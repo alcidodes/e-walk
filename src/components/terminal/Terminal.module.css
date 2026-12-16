@@ -1,0 +1,114 @@
+.ide {
+  --medium-grey: #333333;
+  --medium-dark-grey: #202020;
+
+  background-image: none;
+}
+.ide main {
+  background-color: var(--dark-grey);
+  width: 100%;
+  padding: 0;
+  box-shadow: none;
+  display: grid;
+  grid-auto-rows: auto 1fr;
+}
+.ide main section {
+  overflow: auto;
+}
+.ide aside {
+  background-color: black;
+}
+
+.explorer details > *,
+.explorer ul {
+  padding-left: 30px;
+  margin: 0;
+}
+.explorer ul {
+  list-style: none;
+}
+
+.explorer summary,
+.explorer li {
+  padding: 2px 4px;
+}
+.explorer summary:hover,
+.explorer li:hover {
+  background-color: var(--dark-grey);
+	cursor: pointer;
+}
+
+.explorer a {
+  display: inline-block;
+  width: 100%;
+}
+.explorer a,
+.explorer a:visited,
+.explorer a:hover,
+.explorer a:focus {
+	color: var(--light-grey);
+	text-decoration: none;
+}
+
+.explorer .selectedPage {
+  background-color: var(--medium-dark-grey);
+}
+.explorer .selectedPage:hover {
+  background-color: var(--medium-grey);
+}
+
+.editor {
+  padding: 0 var(--padding);
+}
+.editor ol {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 0;
+}
+.editor ol li {
+  counter-increment: c;
+  display: flex;
+}
+.editor ol li:before {
+  content: counter(c) " ";
+  color: var(--medium-light-grey);
+  min-width: 2ch;
+  padding-right: 3ch;
+  text-align: end;
+}
+
+.terminal {
+  background-color: black;
+  height: 100%;
+  padding: var(--padding);
+  border-top: var(--border);
+}
+.terminal .output {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.terminal .output pre {
+  margin: 0;
+}
+.terminal input {
+  background-color: black;
+  color: var(--light-grey);
+  font-family: var(--font);
+  font-size: var(--font-size);
+  border: none;
+  outline: none;
+  padding: 0;
+}
+.terminal .prompt {
+  font-family: monospace;
+  margin-right: 1ch;
+}
+
+@media (width > 600px) {
+	main {
+		border-left: var(--border);
+	}
+}

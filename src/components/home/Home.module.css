@@ -1,15 +1,14 @@
-:root {
+.home {
 	--map-width: 900px;
   --map-height: 600px;
   --map-aside-width: 250px;
 }
-
-.darkText *,
-.darkText a:visited {
+.home *,
+.home a:visited {
   color: black;
 }
-.darkText a:hover,
-.darkText a:focus {
+.home a:hover,
+.home a:focus {
   color: var(--sea-green);
 }
 

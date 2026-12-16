@@ -7,7 +7,7 @@ import styles from './Photos.module.css'
 
 const Photos = () => {
   return (
-    <div>
+    <div className={styles.photos}>
       <aside>
         <Nav />
         <h1>Welcome to the photo gallery</h1>

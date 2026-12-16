@@ -1,9 +1,12 @@
-:root {
+.bugs {
   --figure-border-width: 20px;
   --figure-padding: 30px;
+
+  background-image: url("../src/images/background/background-c2.png");
 }
 
 .bugContainer {
+  background-color: unset;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -36,7 +39,7 @@
   filter: brightness(95%);
 }
 
-@media (width < 500px) {
+@media (width < 600px) {
   .bugContainer {
     flex-direction: column;
     padding: 0;

@@ -1,5 +1,7 @@
-:root {
+.recipes {
   --book-width: 800px;
+
+  background-image: url("../src/images/background/background-g1.png");
 }
 
 /* Desktop */
@@ -8,6 +10,8 @@
   .recipeContainer {
     width: var(--book-width);
     overflow-x: hidden;
+    border-left: var(--border);
+    border-right: var(--border);
   }
 
   .book {
@@ -21,7 +25,7 @@
 		display: flex;
 		z-index: 2;
 	}
-	.book#start {
+	.book.start {
 		display: flex;
 		z-index: 1;
 	}
@@ -30,23 +34,25 @@
     height: 100%;
     width: 50%;
     overflow-y: auto;
-    /* padding-right: var(--padding);
-    border-right: var(--border); */
   }
-  /* .pageR {
-    padding-left: var(--padding);
-  } */
   .seam {
-    background-color: var(--light-grey);
+    background-color: var(--medium-light-grey);
     width: 1px;
     margin: 0 var(--padding);
   }
+}
+
+.recipeContainer {
+  box-shadow: none;
+}
+
+.pageTurn {
+  margin: var(--margin) 0;
 }
 
 .book ol {
 	list-style: outside decimal;
 }
 .book li {
-	margin-left: -1em;
 	line-height: 1.5em;
 }

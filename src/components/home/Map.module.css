@@ -27,3 +27,10 @@
 .map > a img:hover {
 	transform: scale(1.2);
 }
+
+.mapImg {
+	width: 100%;
+}
+.mapImg img {
+	width: unset;
+}

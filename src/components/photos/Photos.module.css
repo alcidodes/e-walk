@@ -1,9 +1,12 @@
-:root {
+.photos {
   --figure-border-width: 20px;
   --figure-padding: 30px;
+
+  background-image: url("../src/images/background/background-g2.png");
 }
 
 .photoContainer {
+  background-color: unset;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -17,12 +20,6 @@
   border: var(--figure-border-width);
   margin: var(--margin);
   padding: var(--figure-padding);
-}
-.photoContainer figure:nth-child(2n) { 
-  margin-top: 40px;
-}
-.photoContainer figure:nth-child(3n) {
-  margin-bottom: 60px;
 }
 
 .photoContainer figcaption {
@@ -39,7 +36,7 @@
   filter: brightness(95%);
 }
 
-@media (width < 500px) {
+@media (width < 600px) {
   .photoContainer {
     flex-direction: column;
     padding: 0;

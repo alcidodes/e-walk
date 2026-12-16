@@ -4,7 +4,7 @@ import styles from './Recipes.module.css'
 
 const Recipes = () => {
   return (
-    <div>
+    <div className={styles.recipes}>
       <aside>
         <Nav />
         <h1>The cookbook</h1>
@@ -23,7 +23,7 @@ const RecipePages = () => {
 
   recipeData.forEach(recipe => {
     pages.push(RecipePageSpread(recipe))
-    recipeLink = <li key={recipe.id + "-link"}><a href={'#' + recipe.id}>{recipe.name}</a></li>
+    recipeLink = <li key={`${recipe.id}-link`}><a href={'#' + recipe.id}>{recipe.name}</a></li>
     switch (recipe.type) {
       case "Lunch":
         lunchLinks.push(recipeLink)
@@ -39,7 +39,7 @@ const RecipePages = () => {
 
   return (
     <>
-      <div className={styles.book} id={styles.start}>
+      <div className={`${styles.book} ${styles.start}`} id="start">
         <div className={styles.pageL}>
           <h2>Dinner</h2>
           <ul>{dinnerLinks}</ul>
@@ -62,6 +62,7 @@ const RecipePageSpread = (recipe) => {
   return (
     <div className={styles.book} id={recipe.id} key={recipe.id}>
       <div className={styles.pageL}>
+        <div className={styles.pageTurn}><a href="#start">&lt;- back</a></div>
         <h1>{recipe.name}</h1>
         <p>Serves: {recipe.serves}</p>
         <h2>Ingredients</h2>
@@ -71,7 +72,6 @@ const RecipePageSpread = (recipe) => {
       <div className={styles.pageR}>
         <h2>Instructions</h2>
         <ol>{recipe.instructions.map((ins, ind) => <li key={ind}>{ins}</li>)}</ol>
-        <div className={styles.pageTurn}><a href="#start">&lt;- back</a></div>
       </div>
     </div>
   )

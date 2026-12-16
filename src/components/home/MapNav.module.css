@@ -1,12 +1,10 @@
-:root {
-	--legend-width: 160px;
-	--legend-height: 390px;
-	--warnings-width: 200px;
-}
-
 /* Navigation */
 
 .mapNav {
+	--legend-width: 160px;
+	--legend-height: 390px;
+	--warnings-width: 200px;
+
 	display: flex;
 	align-items: end;
 	position: absolute;

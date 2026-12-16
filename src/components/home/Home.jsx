@@ -5,7 +5,7 @@ import styles from './Home.module.css'
 
 const Home = () => {
   return (
-    <div className={styles.darkText}>
+    <div className={styles.home}>
       <main id="content" className={styles.mapContainer}>
         <Map />
         <MapNav />

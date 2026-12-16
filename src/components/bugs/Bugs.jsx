@@ -7,7 +7,7 @@ import styles from './Bugs.module.css'
 
 const Bugs = () => {
   return (
-    <div>
+    <div className={styles.bugs}>
       <aside>
         <Nav />
         <h1>Welcome to the bug gallery</h1>

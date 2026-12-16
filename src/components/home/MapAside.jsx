@@ -1,17 +1,16 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { mapImgPath } from '../../constants'
+import { mapImgPath, iconImgPath } from '../../constants'
 
 import changelog from '../../data/changelog'
 
 import miniBrochure from '../../images/svg/miniBrochure.svg'
-import powerLine from '../../images/svg/powerLine.svg'
 
 import styles from './MapAside.module.css'
 
 const webringScripts = [
-  // "https://cdring.neocities.org/cdring/onionring-variables.js",
-  // "https://cdring.neocities.org/cdring/onionring-widget.js",
+  "https://cdring.neocities.org/cdring/onionring-variables.js",
+  "https://cdring.neocities.org/cdring/onionring-widget.js",
   "https://kglw.neocities.org/onionring-variables.js",
   "https://kglw.neocities.org/onionring-widget.js"
 ]
@@ -20,7 +19,7 @@ const MapAside = () => {
   webringScripts.forEach(url => LoadExternalScript(url))
 
   return (
-    <>
+    <div className={styles.mapAside}>
       <h1>Updates</h1>
       <ul className={styles.changelog}>
         {changelog.map((log, ind) => <li key={ind}><b>{log.date}</b>: {log.desc}</li>)}
@@ -57,12 +56,12 @@ const MapAside = () => {
         <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="./photos"
           style={{ zIndex: 1, marginTop: "-60px", rotate: "-8deg" }}
         >
-          <img src={mapImgPath+"photo.png"} alt="nature photo" />
+          <img src={`${mapImgPath}photo.png`} alt="nature photo" />
         </Link>
 
         <img className={styles.animatedImg} id={styles.left}
-          src={powerLine} alt="electronic trail logo"
-          style={{ alignSelf: "flex-end", marginTop: "-40px", width: "90px", borderRadius: "60px" }}
+          src={`${iconImgPath}electronic-trail-badge.png`} alt="electronic trail logo"
+          style={{ alignSelf: "flex-end", margin: "10px 0", width: "110px", borderRadius: "60px" }}
         />
 
         <div className={`${styles.note} ${styles.cdr}`} id="cdr"
@@ -98,7 +97,7 @@ const MapAside = () => {
           <a href="https://baccyflap.com/noai/?nxt&s=ewa" target="_top">next</a>
         </div>
       </div>
-    </>
+    </div>
   )
 }
 

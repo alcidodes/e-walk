@@ -1,18 +1,18 @@
 import { useState } from 'react'
-import tltData from '../../data/tltData'
-import Nav from '../nav/Nav'
-import AsideDetails from '../aside/AsideDetails'
+import tltData from '../../../data/tltData'
+import Nav from '../../nav/Nav'
+import AsideDetails from '../../aside/AsideDetails'
 import styles from './TLT.module.css'
 
 const TLT = () => {
   const [expandTabs, setExpandTabs] = useState(false)
 
   return (
-    <div>
-      <aside className={styles.tlt}>
+    <div className={styles.tlt}>
+      <aside>
         <Nav />
         <h1>The Locked Tomb</h1>
-        <AsideDetails>
+        {/* <AsideDetails> */}
           <p>
             The Locked Tomb (tlt) is a series of sci-fantasy novels written by Tamsyn Muir.
             there are three books currently out:
@@ -38,7 +38,7 @@ const TLT = () => {
             use the signpost to skip to the top or bottom of the page.
             click on song titles or the button below to view the lyrics and my notes~
           </p>
-        </AsideDetails>
+        {/* </AsideDetails> */}
         <button
           className={styles.expandButton}
           onClick={() => setExpandTabs(expand => !expand)}
@@ -46,7 +46,7 @@ const TLT = () => {
           { expandTabs ? "Collapse all" : "Expand all" }
         </button>
       </aside>
-      <main id="content" className={styles.tlt}>
+      <main id="content">
         <div className={styles.lyricsContainer}>
           {Lyrics(expandTabs)}
 

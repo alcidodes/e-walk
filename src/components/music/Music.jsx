@@ -10,7 +10,7 @@ const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
 
 const Music = () => {
   return (
-    <div>
+    <div className={styles.music}>
       <aside>
         <Nav />
         <h1>Welcome to the album gallery</h1>

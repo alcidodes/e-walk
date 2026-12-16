@@ -20,7 +20,12 @@ const MapNav = () => {
       </div>
       <div className={styles.warnings}>
         <ul>
-          <MapNavDiv icon="warning.png" name="Warning" />
+          <li>
+            <div>
+              <img src={`${mapIconPath}warning.png`} alt="" />
+              <h2>Warning</h2>
+            </div>
+          </li>
           <MapNavDiv icon="phone.png" name="not recommended for mobile viewing" />
           <MapNavDiv icon="js.png" name="ensure javascript is enabled" />
           <MapNavLink path="./bug_spray" icon="bug.png"

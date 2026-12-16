@@ -2,8 +2,25 @@
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: var(--padding);
+  gap: 5px;
+  max-width: var(--aside-width);
 }
-.compactNav * {
+.compactNav *,
+.compactNav a,
+.compactNav a:visited {
+  background-color: var(--sea-green);
+  color: black;
   margin: 0;
+  padding: 0 5px;
+}
+.compactNav a:hover,
+.compactNav a:focus {
+  background-color: unset;
+	color: var(--sea-green);
+}
+.compactNav a {
+  text-decoration: none;
+}
+.compactNav p {
+  flex-grow: 1;
 }

@@ -1,0 +1,97 @@
+/* Fonts */
+
+@font-face {
+  font-family: "PixelOperatorMonoBold";
+  src: url("../../../fonts/PixelOperator-Bold.ttf");
+}
+
+/* Variables */
+
+.deltarune {
+  --peach-pink: #fea0a1;
+  --light-pink: #efbcE7;
+  --off-white: #dddddd;
+
+	--dt-font: "PixelOperatorMonoBold", monospace;
+  --blog-font: "Georgia", Georgia, serif;
+
+	--border: 1px solid white;
+
+  background-image: url("../src/images/background/background-g1.png");
+}
+.deltarune h1 {
+  color: var(--off-white);
+  font-family: var(--dt-font);
+}
+
+/* Main */
+
+.deltarune main ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+.deltarune main li {
+  padding-left: 2ch;
+  text-indent: -2ch;
+}
+.deltarune main li:before {
+  content: "*";
+  padding-right: 1ch;
+}
+
+.twoColumns {
+  column-count: 2;
+  column-gap: var(--margin);
+}
+.twoColumns > * {
+  break-inside: avoid;
+}
+.twoColumns > *:last-child {
+  margin-bottom: 0;
+}
+
+.leftExpandTwoColumns {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: var(--margin);
+  align-items: center;
+}
+
+/* Dialogue boxes */
+
+.dialogueBox,
+.pinkDialogueBox {
+  font-family: var(--dt-font);
+  border: var(--border);
+  padding: var(--padding);
+  margin-bottom: var(--margin);
+}
+
+.dialogueBox {
+  color: var(--off-white);
+}
+
+.pinkDialogueBox > * {
+  background: repeating-linear-gradient(
+    to bottom,
+    white 0,
+    var(--peach-pink) 1.2em
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* .holidayGirlBlog {
+  background-color: var(--light-pink);
+  color: black;
+  font-family: var(--blog-font);
+  padding: var(--padding);
+} */
+
+@media (width < 800px) {
+  .twoColumns {
+    column-count: 1;
+  }
+}

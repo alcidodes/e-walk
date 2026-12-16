@@ -29,7 +29,7 @@ const musicData = [{
   year: "2001",
   genre: "indie rock",
   favTracks: [
-    "Weclome",
+    "Welcome",
     "Deeply",
     "Duvet"
   ],

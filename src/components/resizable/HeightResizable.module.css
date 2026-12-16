@@ -1,0 +1,19 @@
+.resizable {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.resizable > * {
+  height: 100%;
+}
+
+.dragBar {
+  background-color: transparent;
+  height: 5px;
+  width: 100%;
+}
+.dragBar:hover,
+.dragBar:active {
+  background-color: var(--medium-light-grey);
+  cursor: ns-resize;
+}
