@@ -64,7 +64,7 @@ const pageData = [{
   }
 }, {
   path: "./terminal",
-  icon: "unknown.png",
+  icon: "terminal.png",
   name: "terminal",
   pos: {
     left: 780,

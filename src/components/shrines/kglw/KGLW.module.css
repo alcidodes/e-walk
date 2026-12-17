@@ -1,55 +1,90 @@
 .kglw {
-  --album-width: 200px;
+  background-image: none;
 }
 .kglw main {
-  /* display: flex;
-  flex-wrap: wrap; */
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: var(--margin);
-  padding: var(--padding);
+  display: flex;
+  width: 100%;
+  padding: 0;
+  box-shadow: none;
+  overflow: unset;
 }
 
 /* Album gallery */
 
-.albumContainer {
+.selectedAlbum {
+  background-color: var(--dark-grey);
+  max-width: 300px;
+  padding: var(--padding);
+  overflow: auto;
+}
+
+.albumGallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  flex-grow: 1;
+  gap: var(--margin);
+  width: 100%;
+  padding: var(--padding);
+  overflow: auto;
+}
+
+.albumButton {
 	display: flex;
   flex-direction: column;
-  /* flex-grow: 1; */
-  /* min-width: var(--album-width);
-	width: var(--album-width); */
 }
-.albumContainer button {
+.albumButton button {
   background-color: unset;
   align-self: flex-start;
   padding: 0;
+  transition: .1s ease-in-out 0s;
+}
+.albumButton button:hover {
+	transform: scale(1.03);
 }
 
-.albumImg {
-  aspect-ratio: 1;
+@media (width < 1300px) {
+  .albumGallery {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 }
-.albumImg img:hover {
-	mix-blend-mode: luminosity;
+
+@media (width >= 1000px) {
+  .albumGallery {
+    padding-right: var(--padding);
+    border-right: var(--border);
+  }
+
+  .selectedAlbum,
+  .albumButton button {
+    display: block;
+  }
+  .albumButton .albumInfo {
+    display: none;
+  }
+}
+
+@media (width < 1000px) {
+  .kglw main {
+    width: unset;
+    overflow: auto;
+  }
+
+  .albumGallery {
+    grid-template-columns: 1fr 1fr;
+    overflow: unset;
+  }
+
+  .selectedAlbum,
+  .albumButton button {
+    display: none;
+  }
+  .albumButton .albumInfo {
+    display: block;
+  }
 }
 
 @media (width < 800px) {
-  .kglw main {
-    grid-template-columns: 1fr 1fr;
-  }
-  /* .kglw {
-    --album-width: 100px;
-  }
-
-  .albumContainer {
-    flex-direction: column;
-  }
-  .albumImg {
-    padding-bottom: 0;
-  } */
-}
-
-@media (width < 500px) {
-  .kglw main {
+  .albumGallery {
     grid-template-columns: 1fr;
   }
 }

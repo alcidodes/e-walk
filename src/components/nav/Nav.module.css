@@ -24,3 +24,9 @@
 .compactNav p {
   flex-grow: 1;
 }
+
+@media (width < 800px) {
+  .compactNav {
+    max-width: none;
+  }
+}

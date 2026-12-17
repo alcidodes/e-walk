@@ -6,6 +6,7 @@ import AsideDetails from '../aside/AsideDetails'
 import LoadedImage from '../image/LoadedImage'
 import styles from './Music.module.css'
 
+const albumData = musicData.filter(album => album.favTracks.length != 0)
 const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
 
 const Music = () => {
@@ -21,7 +22,7 @@ const Music = () => {
         </AsideDetails>
       </aside>
       <main id="content">
-        {musicData.map(album => AlbumInfo(album))}
+        {albumData.map(album => AlbumInfo(album))}
       </main>
     </div>
   )
@@ -55,9 +56,9 @@ const AlbumInfo = (album) => {
 }
 
 // const AlbumRec = () => {
-//   const randInt = Math.floor(Math.random() * musicData.length)
+//   const randInt = Math.floor(Math.random() * albumData.length)
 //   console.log(randInt)
-//   const a = musicData[randInt]
+//   const a = albumData[randInt]
 //   if (!a) return
 //   return (
 //     <>
@@ -92,7 +93,7 @@ const CurrentlyListening = () => {
 
 const AlbumStats = () => {
   const [albumArtists, albumGenres, albumYears] = [{},{},{}]
-  musicData.forEach(a => {
+  albumData.forEach(a => {
     albumArtists[a.artist] = (albumArtists[a.artist] != null ? albumArtists[a.artist] : 0) + 1
     albumGenres[a.genre] = (albumGenres[a.genre] != null ? albumGenres[a.genre] : 0) + 1
     albumYears[a.year] = (albumYears[a.year] != null ? albumYears[a.year] : 0) + 1
@@ -100,7 +101,7 @@ const AlbumStats = () => {
   return (
     <div className={styles.stats}>
       <p>★ stats</p>
-      <p>total albums: {musicData.length}</p>
+      <p>total albums: {albumData.length}</p>
       <p>top artists:</p>
       <CountedStat obj={albumArtists} num={5} />
       <p>top genres:</p>
