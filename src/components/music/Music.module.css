@@ -1,11 +1,15 @@
 .music {
   --album-width: 200px;
 }
+.music main {
+  padding-bottom: var(--padding);
+}
 
 /* Album gallery */
 
 .albumContainer {
 	display: flex;
+  gap: var(--margin);
 }
 .albumContainer > .albumImg {
   min-width: var(--album-width);
@@ -13,9 +17,7 @@
 }
 
 .albumImg {
-	align-self: flex-start;
-  padding: var(--padding);
-  padding-left: 0;
+  margin-top: var(--margin);
 }
 .albumImg img:hover {
 	mix-blend-mode: luminosity;

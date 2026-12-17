@@ -1,28 +1,42 @@
 .kglw {
   --album-width: 200px;
 }
+.kglw main {
+  /* display: flex;
+  flex-wrap: wrap; */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--margin);
+  padding: var(--padding);
+}
 
 /* Album gallery */
 
 .albumContainer {
 	display: flex;
+  flex-direction: column;
+  /* flex-grow: 1; */
+  /* min-width: var(--album-width);
+	width: var(--album-width); */
 }
-.albumContainer > .albumImg {
-  min-width: var(--album-width);
-	width: var(--album-width);
+.albumContainer button {
+  background-color: unset;
+  align-self: flex-start;
+  padding: 0;
 }
 
 .albumImg {
-	align-self: flex-start;
-  padding: var(--padding);
-  padding-left: 0;
+  aspect-ratio: 1;
 }
 .albumImg img:hover {
 	mix-blend-mode: luminosity;
 }
 
 @media (width < 800px) {
-  .kglw {
+  .kglw main {
+    grid-template-columns: 1fr 1fr;
+  }
+  /* .kglw {
     --album-width: 100px;
   }
 
@@ -31,5 +45,11 @@
   }
   .albumImg {
     padding-bottom: 0;
+  } */
+}
+
+@media (width < 500px) {
+  .kglw main {
+    grid-template-columns: 1fr;
   }
 }
