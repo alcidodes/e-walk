@@ -1,5 +1,6 @@
 import recipeData from '../../data/recipeData'
 import Nav from '../nav/Nav'
+import Signpost from '../signpost/Signpost'
 import styles from './Recipes.module.css'
 
 const Recipes = () => {
@@ -11,8 +12,9 @@ const Recipes = () => {
         <p>here's some recipes</p>
       </aside>
       <main id="content" className={styles.recipeContainer}>
-        {RecipePages()}
+        <RecipePages />
       </main>
+      <Signpost page="recipes" />
     </div>
   )
 }
@@ -22,7 +24,7 @@ const RecipePages = () => {
   let recipeLink = ''
 
   recipeData.forEach(recipe => {
-    pages.push(RecipePageSpread(recipe))
+    pages.push(<RecipePageSpread recipe={recipe} />)
     recipeLink = <li key={`${recipe.id}-link`}><a href={'#' + recipe.id}>{recipe.name}</a></li>
     switch (recipe.type) {
       case "Lunch":
@@ -58,7 +60,7 @@ const RecipePages = () => {
   )
 }
 
-const RecipePageSpread = (recipe) => {
+const RecipePageSpread = ({ recipe }) => {
   return (
     <div className={styles.book} id={recipe.id} key={recipe.id}>
       <div className={styles.pageL}>

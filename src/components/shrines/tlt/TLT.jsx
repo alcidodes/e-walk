@@ -2,6 +2,7 @@ import { useState } from 'react'
 import tltData from '../../../data/tltData'
 import Nav from '../../nav/Nav'
 import AsideDetails from '../../aside/AsideDetails'
+import Signpost from '../../signpost/Signpost'
 import styles from './TLT.module.css'
 
 const TLT = () => {
@@ -35,7 +36,6 @@ const TLT = () => {
             if you haven't yet read tlt, i highly recommend you do before reading any further!
           </p>
           <p>
-            use the signpost to skip to the top or bottom of the page.
             click on song titles or the button below to view the lyrics and my notes~
           </p>
         {/* </AsideDetails> */}
@@ -48,7 +48,7 @@ const TLT = () => {
       </aside>
       <main id="content">
         <div className={styles.lyricsContainer}>
-          {Lyrics(expandTabs)}
+          <Lyrics expandTabs={expandTabs} />
 
           <h1>List of songs</h1>
           <ul className={styles.songList}>
@@ -56,11 +56,12 @@ const TLT = () => {
           </ul>
         </div>
       </main>
+      <Signpost page="tlt" />
     </div>
   )
 }
 
-const Lyrics = (expandTabs) => {
+const Lyrics = ({ expandTabs }) => {
   let currBookTitle = ''
   let currHeaderTitle = ''
   return tltData.map(lyrics => {
@@ -80,13 +81,13 @@ const Lyrics = (expandTabs) => {
       <>
         {bookTitle}
         {headerTitle}
-        {LyricsInfo(lyrics, expandTabs)}
+        <LyricsInfo lyrics={lyrics} expandTabs={expandTabs} />
       </>
     )
   })
 }
 
-const LyricsInfo = (lyrics, expandTabs) => {
+const LyricsInfo = ({ lyrics, expandTabs }) => {
   const title = `${lyrics.song} - ${lyrics.artist}`
   return (
     <details className={styles.lyrics} key={title} open={expandTabs}>
@@ -94,7 +95,7 @@ const LyricsInfo = (lyrics, expandTabs) => {
       <div className={styles.columnContainer}>
         <div>
           <i>lyrics</i>
-          <ul style={{ color: getLyricColour(lyrics.perspective) }}>
+          <ul className={getLyricClass(lyrics.perspective)}>
             {lyrics.lyrics.map((line, ind) => <li key={ind}>{line}</li>)}
           </ul>
         </div>
@@ -107,20 +108,20 @@ const LyricsInfo = (lyrics, expandTabs) => {
   )
 }
 
-const getLyricColour = (perspective) => {
+const getLyricClass = (perspective) => {
   switch (perspective) {
     case "Gideon":
     case "Kiriona":
-      return "var(--gideon-text-color)";
+      return styles.gideon;
     case "Harrow":
-      return "var(--harrow-text-color)";
+      return styles.harrow;
     case "Pyrrha":
-      return "var(--pyrrha-text-color)";
+      return styles.pyrrha;
     case "Nona":
     case "Alecto":
-      return "var(--alecto-text-color)";
+      return styles.alecto;
     default:
-      return "var(--john-text-color)";
+      return styles.john;
   }
 }
 

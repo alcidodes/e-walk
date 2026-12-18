@@ -1,7 +1,14 @@
 /* Signpost */
 
+.container {
+	display: block;
+	position: fixed;
+	bottom: -5px;
+	right: 90px;
+}
+
 .signpost,
-.signpost > * {
+.sign {
 	display: flex;
 	align-self: center;
 	text-align: center;
@@ -18,7 +25,7 @@
 	margin-bottom: 80px;
 }
 
-.signpost > * {
+.sign {
 	background-image: linear-gradient(to bottom, #4d3221, #62462c, #4d3221, #1a1d1e);
 	width: max-content;
 	max-width: 220px;
@@ -28,17 +35,25 @@
 	margin-top: 10px;
 	padding: 0 10px;
 }
-.signpost > * > * {
-	width: fit-content;
+.sign a {
+	color: white;
 	padding: 5px;
-	align-self: center;
 }
-.signpost > * p {
-  margin: 0;
-	padding-left: 0;
-	padding-right: 0;
-}
-.signpost > * a,
-.signpost > * a:visited {
+.sign a,
+.sign a:visited {
 	text-decoration: none;
+}
+.sign a:hover,
+.sign a:focus {
+	color: black;
+}
+.sign #centreLink {
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+@media (width < 1300px) {
+	.container {
+		display: none;
+	}
 }

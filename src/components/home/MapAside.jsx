@@ -16,7 +16,7 @@ const webringScripts = [
 ]
 
 const MapAside = () => {
-  webringScripts.forEach(url => LoadExternalScript(url))
+  webringScripts.forEach(url => loadExternalScript(url))
 
   return (
     <div className={styles.mapAside}>
@@ -29,7 +29,7 @@ const MapAside = () => {
         <Link className={styles.animatedImg} id={styles.left} to="./kglw"
           style={{ zIndex: 1, alignSelf: "center", rotate: "10deg", boxShadow: "none" }}
         >
-          <img src={mapImgPath+"warning-croc.png"} alt="beware of crocodiles" title="beware of crocodiles" />
+          <img src={`${mapImgPath}warning-croc.png`} alt="beware of crocodiles" title="beware of crocodiles" />
         </Link>
 
         <div className={`${styles.animatedImg} ${styles.note}`} id={styles.right}
@@ -101,7 +101,7 @@ const MapAside = () => {
   )
 }
 
-const LoadExternalScript = (url) => {
+const loadExternalScript = (url) => {
   useEffect(() => {
     const script = document.createElement('script')
   

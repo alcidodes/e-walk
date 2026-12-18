@@ -9,7 +9,7 @@ const Map = () => {
       <img src={`${mapImgPath}map.png`} alt="" />
       <h1 className={styles.titleText} style={{ top: "10px", left: "1ch" }}>Welcome to the</h1>
       <h1 className={styles.titleText} style={{ top: "40px", left: "3ch" }}>electronic trail</h1>
-      {pageData.map(page => MapLink(page))}
+      {pageData.map(page => <MapLink {...page} />)}
     </div>
   )
 }

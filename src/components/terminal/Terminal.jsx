@@ -38,8 +38,6 @@ const Terminal = () => {
     setTerminalOutput(terminalOutput => [...terminalOutput, ...lines])
   }
 
-  // terminal input funcs
-
   const handleTerminalChange = (e) => {
     e.preventDefault()
     setTerminalInput(e.target.value)
@@ -123,7 +121,7 @@ const Terminal = () => {
               {
                 pageData
                   .filter(page => !(pageRegex.test(page.path)))
-                  .map(page => TerminalNavLink(page))
+                  .map(page => <TerminalNavLink page={page} />)
               }
             </ul>
             <details open={true}>
@@ -132,7 +130,7 @@ const Terminal = () => {
                 {
                   pageData
                     .filter(page => (pageRegex.test(page.path)))
-                    .map(page => TerminalNavLink(page))
+                    .map(page => <TerminalNavLink page={page} />)
                 }
               </ul>
             </details>
@@ -171,7 +169,7 @@ const Terminal = () => {
   )
 }
 
-const TerminalNavLink = (page) => {
+const TerminalNavLink = ({ page }) => {
   const pathName = page.path.replace(/\..*\//, '')
   return (
     <li key={page.name} className={ pathName == "terminal" ? styles.selectedPage : '' }>

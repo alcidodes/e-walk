@@ -5,7 +5,8 @@ const pageData = [{
   pos: {
     left: 130,
     top:  120
-  }
+  },
+  signpost: false
 }, {
   path: "./links",
   icon: "pointer.png",
@@ -13,15 +14,17 @@ const pageData = [{
   pos: {
     left: 170,
     top:  120
-  }
+  },
+  signpost: false
 }, {
-  path: "./guestbook",
+  path: "https://e-walk.atabook.org/",
   icon: "person.png",
   name: "guestbook",
   pos: {
     left: 280,
     top:  180
-  }
+  },
+  signpost: false
 }, {
   path: "./bugs",
   icon: "bug.png",
@@ -29,7 +32,8 @@ const pageData = [{
   pos: {
     left: 225,
     top:  270
-  }
+  },
+  signpost: true
 }, {
   path: "./photos",
   icon: "camera.png",
@@ -37,7 +41,8 @@ const pageData = [{
   pos: {
     left: 225,
     top:  310
-  }
+  },
+  signpost: true
 }, {
   path: "./music",
   icon: "music.png",
@@ -45,7 +50,8 @@ const pageData = [{
   pos: {
     left: 720,
     top:  390
-  }
+  },
+  signpost: true
 }, {
   path: "./media_log",
   icon: "book.png",
@@ -53,7 +59,8 @@ const pageData = [{
   pos: {
     left: 760,
     top:  390
-  }
+  },
+  signpost: false
 }, {
   path: "./recipes",
   icon: "food.png",
@@ -61,7 +68,8 @@ const pageData = [{
   pos: {
     left: 740,
     top:  220
-  }
+  },
+  signpost: true
 }, {
   path: "./terminal",
   icon: "terminal.png",
@@ -69,7 +77,8 @@ const pageData = [{
   pos: {
     left: 780,
     top:  220
-  }
+  },
+  signpost: false
 }, {
   path: "./chainmail",
   icon: "unknown.png",
@@ -77,7 +86,8 @@ const pageData = [{
   pos: {
     left: 280,
     top:  310
-  }
+  },
+  signpost: false
 }, {
   path: "./shrines/tlt",
   icon: "skull.png",
@@ -85,7 +95,8 @@ const pageData = [{
   pos: {
     left: 385,
     top:  45
-  }
+  },
+  signpost: true
 }, {
   path: "./shrines/kglw",
   icon: "kglw.png",
@@ -93,7 +104,8 @@ const pageData = [{
   pos: {
     left: 590,
     top:  160
-  }
+  },
+  signpost: true
 }, {
   path: "./shrines/deltarune",
   icon: "deltarune.png",
@@ -101,7 +113,8 @@ const pageData = [{
   pos: {
     left: 480,
     top:  350
-  }
+  },
+  signpost: true
 }]
 
 export default pageData

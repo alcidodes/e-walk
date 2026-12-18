@@ -2,6 +2,7 @@ import { photoImgPath } from '../../constants'
 import photoData from '../../data/photoData'
 import Nav from '../nav/Nav'
 // import AsideDetails from '../aside/AsideDetails'
+import Signpost from '../signpost/Signpost'
 import LoadedImage from '../image/LoadedImage'
 import styles from './Photos.module.css'
 
@@ -14,13 +15,14 @@ const Photos = () => {
         <p>these where taken by me using my phone</p>
       </aside>
       <main id="content" className={styles.photoContainer}>
-        {photoData.map(photo => Photo(photo))}
+        {photoData.map(photo => <Photo photo={photo} />)}
       </main>
+      <Signpost page="photos" />
     </div>
   )
 }
 
-const Photo = (photo) => {
+const Photo = ({ photo }) => {
   return (
     <figure key={photo.id}>
       <LoadedImage

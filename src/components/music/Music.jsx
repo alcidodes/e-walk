@@ -3,6 +3,7 @@ import musicData from '../../data/musicData'
 import currentlyListening from '../../data/currentlyListening'
 import Nav from '../nav/Nav'
 import AsideDetails from '../aside/AsideDetails'
+import Signpost from '../signpost/Signpost'
 import LoadedImage from '../image/LoadedImage'
 import styles from './Music.module.css'
 
@@ -22,13 +23,14 @@ const Music = () => {
         </AsideDetails>
       </aside>
       <main id="content">
-        {albumData.map(album => AlbumInfo(album))}
+        {albumData.map(album => <AlbumInfo album={album} />)}
       </main>
+      <Signpost page="music" />
     </div>
   )
 }
 
-const AlbumInfo = (album) => {
+const AlbumInfo = ({ album }) => {
   return (
     <div className={styles.albumContainer} key={album.id}>
       <LoadedImage

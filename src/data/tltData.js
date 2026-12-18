@@ -1162,7 +1162,7 @@ const tltData = [{
 		"I've seen it coming"
 	]
 }, {
-  song: "Doppelganger",
+  song: "Doppelgänger",
   artist: "Sea Power",
   book: "Nona",
   header: "day 5 (24 hours until the tomb opens)",

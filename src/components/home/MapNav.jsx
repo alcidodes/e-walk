@@ -15,7 +15,7 @@ const MapNav = () => {
           <MapNavDiv icon="waterways.png" name="waterways" />
           <MapNavDiv icon="sealed-road.png" name="sealed road" />
           <MapNavDiv icon="walking-track.png" name="walking track" />
-          {pageData.map(page => MapNavLink(page))}
+          {pageData.map(page => <MapNavLink {...page} />)}
         </ul>
       </div>
       <div className={styles.warnings}>

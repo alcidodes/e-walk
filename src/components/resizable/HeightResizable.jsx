@@ -7,7 +7,6 @@ const HeightResizable = ({ children, defaultHeight, minHeight, maxHeight }) => {
 
   const onMouseDown = (e) => {
     setPressed(true)
-    // e.preventDefault()
   }
 
   useEffect(() => {

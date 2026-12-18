@@ -2,6 +2,7 @@ import { bugImgPath } from '../../constants'
 import bugData from '../../data/bugData'
 import Nav from '../nav/Nav'
 import AsideDetails from '../aside/AsideDetails'
+import Signpost from '../signpost/Signpost'
 import LoadedImage from '../image/LoadedImage'
 import styles from './Bugs.module.css'
 
@@ -11,22 +12,25 @@ const Bugs = () => {
       <aside>
         <Nav />
         <h1>Welcome to the bug gallery</h1>
-        <p>these guys were drawn by me using coloured pencil</p>
+        <p>these guys were drawn by me using coloured pencil.</p>
         <AsideDetails>
-          <p>beetles are insects in the order coleoptera</p>
-          <p>they the largest order of insects and make up 25% of all known animal species</p>
-          <p>they play important roles in their ecosystem as pollinators, decomposers, and food sources</p>
-          <p>i love beetles, they vary so widely in form and colour that i never get bored of drawing them</p>
+          <p>
+            beetles are insects in the order coleoptera.
+            they the largest order of insects and make up 25% of all known animal species.
+            they play important roles in their ecosystem as pollinators, decomposers, and food sources.
+          </p>
+          <p>i love beetles, they vary so widely in form and colour that i never get bored of drawing them.</p>
         </AsideDetails>
       </aside>
       <main id="content" className={styles.bugContainer}>
-        {bugData.map(bug => Bug(bug))}
+        {bugData.map(bug => <Bug bug={bug} />)}
       </main>
+      <Signpost page="bugs" />
     </div>
   )
 }
 
-const Bug = (bug) => {
+const Bug = ({ bug }) => {
   return (
     <div className={styles.figureBorder} key={bug.id}>
       <figure>

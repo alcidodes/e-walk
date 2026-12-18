@@ -1,4 +1,5 @@
 import Nav from '../../nav/Nav'
+import Signpost from '../../signpost/Signpost'
 import styles from './Deltarune.module.css'
 
 const Deltarune = () => {
@@ -7,13 +8,9 @@ const Deltarune = () => {
       <aside>
         <Nav />
         <h1>DELTARUNE SPECULATION</h1>
-        <p>
-          here's a collection of tidbits, predictions, and micro theories i have about Deltarune...
-          a lot of these aren't fully fleshed out, they are just interesting possibilities
-        </p>
-        <p>
-          last updated: 16-12-26
-        </p>
+        <p>here's a collection of tidbits, predictions, and micro theories i have about Deltarune...</p>
+        <p>a lot of these aren't fully fleshed out, they are just interesting possibilities.</p>
+        <p>last updated: 16-12-26</p>
       </aside>
       <main id="content">
         <section>
@@ -195,6 +192,7 @@ const Deltarune = () => {
           </p>
         </section>
       </main>
+      <Signpost page="deltarune" />
     </div>
   )
 }

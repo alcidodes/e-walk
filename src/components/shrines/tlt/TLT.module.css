@@ -2,18 +2,12 @@
   --small-padding: calc(0.5 * var(--padding));
   --large-padding: calc(1.5 * var(--padding));
 
-	--gideon-text-color: #d78930;
-	--harrow-text-color: #5383d6;
-	--pyrrha-text-color: #cc3f3f;
-	--alecto-text-color: #d7c840;
-  --john-text-color: var(--light-grey);
-
   background-image: url("../src/images/background/background-space.png");
   background-size: contain;
   background-position-x: right;
 }
 .tlt h1 {
-  color: #dddddd;
+  color: var(--off-white);
 }
 
 .expandButton {
@@ -60,6 +54,24 @@
 .songList {
   list-style: none;
   padding-left: var(--large-padding);
+}
+
+/* Lyric colours */
+
+.gideon {
+  color: #d78930;
+}
+.harrow {
+  color: #5383d6;
+}
+.pyrrha {
+  color: #cc3f3f;
+}
+.alecto {
+  color: #d7c840;
+}
+.john {
+  color: var(--light-grey);
 }
 
 @media (width < 900px) {

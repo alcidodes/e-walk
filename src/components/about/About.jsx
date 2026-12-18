@@ -83,7 +83,7 @@ const About = () => {
 								<h2>About the webmaster</h2>
 								<p>my name is el (she/her). i'm an undergrad computer science student who loves art, music, games,
 									reading, nature walks, and food.</p>
-								<p>when not at uni i'm usually working on this site, listening to <Link to="../kglw">king gizzard
+								<p>when not at uni i'm usually working on this site, listening to <Link to="../shrines/kglw">king gizzard
 								  and the lizard wizard</Link>, or overthinking everything.</p>
 							</div>
 						</div>

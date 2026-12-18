@@ -3,6 +3,7 @@ import { albumImgPath } from '../../../constants'
 import musicData from '../../../data/musicData'
 import Nav from '../../nav/Nav'
 import AsideDetails from '../../aside/AsideDetails'
+import Signpost from '../../signpost/Signpost'
 import LoadedImage from '../../image/LoadedImage'
 import styles from './KGLW.module.css'
 
@@ -35,6 +36,7 @@ const KGLW = () => {
           <AlbumInfo album={selectedAlbum} />
         </section>
       </main>
+      <Signpost page="kglw" />
     </div>
   )
 }

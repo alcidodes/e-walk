@@ -1,21 +1,14 @@
-/* Fonts */
-
 @font-face {
   font-family: "PixelOperatorMonoBold";
   src: url("../../../fonts/PixelOperator-Bold.ttf");
 }
 
-/* Variables */
-
 .deltarune {
   --peach-pink: #fea0a1;
   --light-pink: #efbcE7;
-  --off-white: #dddddd;
 
 	--dt-font: "PixelOperatorMonoBold", monospace;
   --blog-font: "Georgia", Georgia, serif;
-
-	--border: 1px solid white;
 
   background-image: url("../src/images/background/background-g1.png");
 }
