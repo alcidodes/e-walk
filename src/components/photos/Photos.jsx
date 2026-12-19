@@ -1,8 +1,8 @@
-import { photoImgPath } from '../../constants'
-import photoData from '../../data/photoData'
-import Nav from '../nav/Nav'
-import Signpost from '../signpost/Signpost'
-import LoadedImage from '../image/LoadedImage'
+import { photoImgPath } from '../../constants.js'
+import photoData from '../../data/photoData.js'
+import Nav from '../nav/Nav.jsx'
+import Signpost from '../signpost/Signpost.jsx'
+import LoadedImage from '../image/LoadedImage.jsx'
 import styles from './Photos.module.css'
 
 const Photos = () => {

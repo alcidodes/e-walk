@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { aboutImgPath, iconImgPath } from '../../constants.js'
-import Nav from '../nav/Nav'
-import LoadedImage from '../image/LoadedImage'
+import Nav from '../nav/Nav.jsx'
+import LoadedImage from '../image/LoadedImage.jsx'
 import styles from './About.module.css'
 
 const About = () => {

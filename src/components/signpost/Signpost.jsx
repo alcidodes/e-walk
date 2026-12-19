@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import pageData from '../../data/pageData'
+import pageData from '../../data/pageData.js'
 import styles from './Signpost.module.css'
 
 const Signpost = ({ page }) => {

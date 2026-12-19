@@ -1,6 +1,6 @@
-import recipeData from '../../data/recipeData'
-import Nav from '../nav/Nav'
-import Signpost from '../signpost/Signpost'
+import recipeData from '../../data/recipeData.js'
+import Nav from '../nav/Nav.jsx'
+import Signpost from '../signpost/Signpost.jsx'
 import styles from './Recipes.module.css'
 
 const Recipes = () => {

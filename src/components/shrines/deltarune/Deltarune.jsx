@@ -1,5 +1,5 @@
-import Nav from '../../nav/Nav'
-import Signpost from '../../signpost/Signpost'
+import Nav from '../../nav/Nav.jsx'
+import Signpost from '../../signpost/Signpost.jsx'
 import styles from './Deltarune.module.css'
 
 const Deltarune = () => {
@@ -86,7 +86,7 @@ const Deltarune = () => {
           <section className={styles.dialogueBox} title="Yellow and Blue battle, ch5">
             <div className={styles.leftExpandTwoColumns}>
               <p>It's evidence. You'll know what it was evidence for when it happens.</p>
-              <img src="/images/deltarune/egg.png" alt="egg" />
+              <img src="/public/images/deltarune/egg.png" alt="egg" />
             </div>
           </section>
   

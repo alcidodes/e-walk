@@ -5,7 +5,7 @@
 	--dt-font: "PixelOperatorMonoBold", monospace;
   --blog-font: "Georgia", Georgia, serif;
 
-  background-image: url("/images/background/background-g1.png");
+  background-image: url("/public/images/background/background-g1.png");
 }
 .deltarune h1 {
   color: var(--off-white);

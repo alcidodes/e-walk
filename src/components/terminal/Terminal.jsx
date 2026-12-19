@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { shrinePageRegex, rootDir, initText, commandList, houseLines } from './terminalConstants'
-import blogData from '../../data/blogData'
-import pageData from '../../data/pageData'
+import { shrinePageRegex, rootDir, initText, commandList, houseLines } from './terminalConstants.js'
+import blogData from '../../data/blogData.js'
+import pageData from '../../data/pageData.js'
+import HeightResizable from '../resizable/HeightResizable.jsx'
 import styles from './Terminal.module.css'
-import HeightResizable from '../resizable/HeightResizable'
 
 const Terminal = () => {
   const [currDir, setCurrDir] = useState('/')

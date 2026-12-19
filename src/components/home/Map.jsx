@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
-import { mapImgPath, mapIconPath } from '../../constants'
-import pageData from '../../data/pageData'
+import { mapImgPath, mapIconPath } from '../../constants.js'
+import pageData from '../../data/pageData.js'
 import styles from './Map.module.css'
 
 const Map = () => {

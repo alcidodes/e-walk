@@ -1,9 +1,9 @@
-import { bugImgPath } from '../../constants'
-import bugData from '../../data/bugData'
-import Nav from '../nav/Nav'
-import AsideDetails from '../aside/AsideDetails'
-import Signpost from '../signpost/Signpost'
-import LoadedImage from '../image/LoadedImage'
+import { bugImgPath } from '../../constants.js'
+import bugData from '../../data/bugData.js'
+import Nav from '../nav/Nav.jsx'
+import AsideDetails from '../aside/AsideDetails.jsx'
+import Signpost from '../signpost/Signpost.jsx'
+import LoadedImage from '../image/LoadedImage.jsx'
 import styles from './Bugs.module.css'
 
 const Bugs = () => {

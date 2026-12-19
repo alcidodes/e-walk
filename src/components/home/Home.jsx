@@ -1,6 +1,6 @@
-import Map from './Map'
-import MapAside from './MapAside'
-import MapNav from './MapNav'
+import Map from './Map.jsx'
+import MapAside from './MapAside.jsx'
+import MapNav from './MapNav.jsx'
 import styles from './Home.module.css'
 
 const Home = () => {

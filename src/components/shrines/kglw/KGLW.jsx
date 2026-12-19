@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { albumImgPath } from '../../../constants'
-import musicData from '../../../data/musicData'
-import Nav from '../../nav/Nav'
-import AsideDetails from '../../aside/AsideDetails'
-import Signpost from '../../signpost/Signpost'
-import LoadedImage from '../../image/LoadedImage'
+import { albumImgPath } from '../../../constants.js'
+import musicData from '../../../data/musicData.js'
+import Nav from '../../nav/Nav.jsx'
+import AsideDetails from '../../aside/AsideDetails.jsx'
+import Signpost from '../../signpost/Signpost.jsx'
+import LoadedImage from '../../image/LoadedImage.jsx'
 import styles from './KGLW.module.css'
 
 const kglwData = musicData.filter(album => album.artist == "King Gizzard & The Lizard Wizard").toReversed()

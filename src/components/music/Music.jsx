@@ -1,10 +1,10 @@
-import { albumImgPath } from '../../constants'
-import musicData from '../../data/musicData'
-import currentlyListening from '../../data/currentlyListening'
-import Nav from '../nav/Nav'
-import AsideDetails from '../aside/AsideDetails'
-import Signpost from '../signpost/Signpost'
-import LoadedImage from '../image/LoadedImage'
+import { albumImgPath } from '../../constants.js'
+import musicData from '../../data/musicData.js'
+import currentlyListening from '../../data/currentlyListening.js'
+import Nav from '../nav/Nav.jsx'
+import AsideDetails from '../aside/AsideDetails.jsx'
+import Signpost from '../signpost/Signpost.jsx'
+import LoadedImage from '../image/LoadedImage.jsx'
 import styles from './Music.module.css'
 
 const albumData = musicData.filter(album => album.favTracks.length != 0)

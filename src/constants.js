@@ -1,5 +1,5 @@
 
-const imgPath = "/images/"
+const imgPath = "/public/images/"
 
 const mapImgPath = imgPath + "map/"
 const mapIconPath = mapImgPath + "icons/"

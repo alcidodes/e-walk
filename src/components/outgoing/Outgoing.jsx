@@ -1,5 +1,5 @@
-import { buttonImgPath } from '../../constants'
-import Nav from '../nav/Nav'
+import { buttonImgPath } from '../../constants.js'
+import Nav from '../nav/Nav.jsx'
 import styles from './Outgoing.module.css'
 
 const Outgoing = () => {

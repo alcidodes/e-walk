@@ -1,4 +1,4 @@
-import Nav from '../nav/Nav'
+import Nav from '../nav/Nav.jsx'
 
 const NotFound = () => {
   return (

@@ -1,11 +1,8 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { mapImgPath, iconImgPath } from '../../constants'
-
-import changelog from '../../data/changelog'
-
-import miniBrochure from '/images/svg/miniBrochure.svg'
-
+import { mapImgPath, iconImgPath } from '../../constants.js'
+import changelog from '../../data/changelog.js'
+import miniBrochure from '/public/images/svg/miniBrochure.svg'
 import styles from './MapAside.module.css'
 
 const webringScripts = [
