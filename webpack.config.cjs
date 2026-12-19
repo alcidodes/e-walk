@@ -3,7 +3,7 @@ const path = require("path")
 module.exports = {
   mode: "development",
   entry: "./src/main.jsx",
-  output: { path: path.resolve(__dirname, "dist") },
+  output: { path: path.resolve(__dirname, "public") },
   module: {
     rules: [
       {
@@ -15,6 +15,19 @@ module.exports = {
             presets: ["@babel/preset-env", "@babel/preset-react"],
           }
         },
+      },
+      {
+        test: /\.css$/,
+        use: [
+          "style-loader",
+          {
+            loader: "css-loader",
+            options: {
+              importLoaders: 1,
+              modules: true,
+            },
+          },
+        ],
       },
     ],
   },

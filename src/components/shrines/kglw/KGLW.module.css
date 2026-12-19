@@ -33,6 +33,7 @@
   flex-direction: column;
 }
 .albumButton button {
+  color: var(--light-grey);
   background-color: unset;
   align-self: flex-start;
   padding: 0;
