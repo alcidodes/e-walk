@@ -15,9 +15,9 @@ const Signpost = ({ page }) => {
     <div className={styles.container}>
       <div className={styles.signpost}>
         <div className={styles.sign}>
-          <Link to={prevPage.path.replace(/^\./, '')}>prev</Link>
+          <Link to={prevPage.path}>prev</Link>
           <Link to="/" id={styles.centreLink}>★</Link>
-          <Link to={nextPage.path.replace(/^\./, '')}>next</Link>
+          <Link to={nextPage.path}>next</Link>
         </div>
       </div>
     </div>

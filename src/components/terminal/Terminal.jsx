@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { pageRegex, rootDir, initText, commandList, houseLines } from './terminalConstants'
+import { shrinePageRegex, rootDir, initText, commandList, houseLines } from './terminalConstants'
 import blogData from '../../data/blogData'
 import pageData from '../../data/pageData'
 import styles from './Terminal.module.css'
@@ -109,7 +109,7 @@ const Terminal = () => {
               <li><Link to="/">home</Link></li>
               {
                 pageData
-                  .filter(page => !(pageRegex.test(page.path)))
+                  .filter(page => !(shrinePageRegex.test(page.path)) && page.name != "guestbook")
                   .map(page => <TerminalNavLink key={page.name} page={page} />)
               }
             </ul>
@@ -118,7 +118,7 @@ const Terminal = () => {
               <ul>
                 {
                   pageData
-                    .filter(page => (pageRegex.test(page.path)))
+                    .filter(page => (shrinePageRegex.test(page.path)) && page.name != "guestbook")
                     .map(page => <TerminalNavLink key={page.name} page={page} />)
                 }
               </ul>
@@ -159,10 +159,9 @@ const Terminal = () => {
 }
 
 const TerminalNavLink = ({ page }) => {
-  const pathName = page.path.replace(/\..*\//, '')
   return (
-    <li className={ pathName == "terminal" ? styles.selectedPage : '' }>
-      <Link to={`.${page.path}`}>{pathName}</Link>
+    <li className={ page.name == "terminal" ? styles.selectedPage : '' }>
+      <Link to={page.path}>{page.name}</Link>
     </li>
   )
 }

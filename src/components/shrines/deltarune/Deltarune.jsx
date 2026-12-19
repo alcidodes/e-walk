@@ -86,7 +86,7 @@ const Deltarune = () => {
           <section className={styles.dialogueBox} title="Yellow and Blue battle, ch5">
             <div className={styles.leftExpandTwoColumns}>
               <p>It's evidence. You'll know what it was evidence for when it happens.</p>
-              <img src="../src/images/deltarune/egg.png" alt="egg" />
+              <img src="/images/deltarune/egg.png" alt="egg" />
             </div>
           </section>
   

@@ -4,7 +4,7 @@ import { mapImgPath, iconImgPath } from '../../constants'
 
 import changelog from '../../data/changelog'
 
-import miniBrochure from '../../images/svg/miniBrochure.svg'
+import miniBrochure from '/images/svg/miniBrochure.svg'
 
 import styles from './MapAside.module.css'
 

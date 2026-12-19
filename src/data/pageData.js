@@ -1,5 +1,5 @@
 const pageData = [{
-  path: "./about",
+  path: "/about",
   icon: "info.png",
   name: "info",
   pos: {
@@ -8,7 +8,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "./links",
+  path: "/links",
   icon: "pointer.png",
   name: "links",
   pos: {
@@ -26,7 +26,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "./bugs",
+  path: "/bugs",
   icon: "bug.png",
   name: "insects",
   pos: {
@@ -35,7 +35,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "./photos",
+  path: "/photos",
   icon: "camera.png",
   name: "photos",
   pos: {
@@ -44,7 +44,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "./music",
+  path: "/music",
   icon: "music.png",
   name: "music",
   pos: {
@@ -53,7 +53,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "./media_log",
+  path: "/media_log",
   icon: "book.png",
   name: "media log",
   pos: {
@@ -62,7 +62,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "./recipes",
+  path: "/recipes",
   icon: "food.png",
   name: "cookbook",
   pos: {
@@ -71,7 +71,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "./terminal",
+  path: "/terminal",
   icon: "terminal.png",
   name: "terminal",
   pos: {
@@ -80,7 +80,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "./chainmail",
+  path: "/chainmail",
   icon: "unknown.png",
   name: "chainmail",
   pos: {
@@ -89,27 +89,27 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "./shrines/tlt",
+  path: "/shrines/tlt",
   icon: "skull.png",
-  name: "tlt shrine",
+  name: "tlt",
   pos: {
     left: 385,
     top:  45
   },
   signpost: true
 }, {
-  path: "./shrines/kglw",
+  path: "/shrines/kglw",
   icon: "kglw.png",
-  name: "kglw shrine",
+  name: "kglw",
   pos: {
     left: 590,
     top:  160
   },
   signpost: true
 }, {
-  path: "./shrines/deltarune",
+  path: "/shrines/deltarune",
   icon: "deltarune.png",
-  name: "dt shrine",
+  name: "deltarune",
   pos: {
     left: 480,
     top:  350

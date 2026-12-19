@@ -18,7 +18,7 @@
 	display: flex;
 	flex-direction: column;
   background-color: var(--light-green);
-	background: url("../../images/map/noise.png");
+	background: url("/images/map/noise.png");
 	background-size: cover;
 	background-repeat: repeat-y;
   height: var(--corkboard-height);

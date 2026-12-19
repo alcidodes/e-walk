@@ -2,7 +2,7 @@
   --figure-border-width: 20px;
   --figure-padding: 30px;
 
-  background-image: url("../src/images/background/background-g2.png");
+  background-image: url("/images/background/background-g2.png");
 }
 
 .photoContainer {

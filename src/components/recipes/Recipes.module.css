@@ -1,7 +1,7 @@
 .recipes {
   --book-width: 800px;
 
-  background-image: url("../src/images/background/background-g1.png");
+  background-image: url("/images/background/background-g1.png");
 }
 
 /* Desktop */

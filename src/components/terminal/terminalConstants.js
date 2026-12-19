@@ -1,4 +1,4 @@
-const pageRegex = /\.\/.*\/.*/
+const shrinePageRegex = /\/.*\/.*/
 const rootDir = "~/src/data/blogs"
 
 const initText = [
@@ -36,4 +36,4 @@ const houseLines = [
   "```````````````````````"
 ]
 
-export { pageRegex, rootDir, initText, commandList, houseLines }
+export { shrinePageRegex, rootDir, initText, commandList, houseLines }
