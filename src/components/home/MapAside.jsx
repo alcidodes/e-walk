@@ -39,8 +39,8 @@ const MapAside = () => {
       </ul>
         
       <div className={styles.corkboard}>
-        <Link className={styles.animatedImg} id={styles.left} to="./kglw"
-          style={{ zIndex: 1, alignSelf: "center", rotate: "10deg", boxShadow: "none" }}
+        <Link className={styles.animatedImg} id={styles.left} to="/shrines/kglw"
+          style={{ zIndex: 1, alignSelf: "center", rotate: "12deg", boxShadow: "none" }}
         >
           <img src={`${mapImgPath}warning-croc.png`} alt="beware of crocodiles" title="beware of crocodiles" />
         </Link>
@@ -60,13 +60,13 @@ const MapAside = () => {
           scroll down for webrings
         </p>
 
-        <Link className={styles.animatedImg} id={styles.left} to="./about"
+        <Link className={styles.animatedImg} id={styles.left} to="/about"
           style={{ alignSelf: "center", marginTop: "25px", marginLeft: "70px", height: "150px", rotate: "-5deg" }}
         >
           <img src={miniBrochure} alt="a brochure" />
         </Link>
 
-        <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="./photos"
+        <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="/photos"
           style={{ zIndex: 1, marginTop: "-60px", rotate: "-8deg" }}
         >
           <img src={`${mapImgPath}photo.png`} alt="nature photo" />

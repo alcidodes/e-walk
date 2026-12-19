@@ -83,7 +83,7 @@ const About = () => {
 								<h2>About the webmaster</h2>
 								<p>my name is el (she/her). i'm an undergrad computer science student who loves art, music, games,
 									reading, nature walks, and food.</p>
-								<p>when not at uni i'm usually working on this site, listening to <Link to="../shrines/kglw">king gizzard
+								<p>when not at uni i'm usually working on this site, listening to <Link to="/shrines/kglw">king gizzard
 								  and the lizard wizard</Link>, or overthinking everything.</p>
 							</div>
 						</div>
@@ -111,7 +111,7 @@ const About = () => {
 								<p>this site is a self-indulgent display of my interests and hobbies, and it will probably forever be a
 									work in progress.</p>
 								<p>it was made with reactjs using vscode and tested on firefox. i update the site
-									via <a href="https://github.com/alcidodes/e-walk">github</a> and neocities cli.
+									via <a href="https://github.com/alcidodes/e-walk">github</a>.
 								</p>
 								<p>
 									i've done my best to make this site accessible by using alt text, high contrast, readable fonts, and
@@ -122,7 +122,7 @@ const About = () => {
 								<p>take a walk through here for however long you like, follow the signposts if you get lost, and thanks
 									for passing by!</p>
 								<p>consider following me on <a href="https://neocities.org/site/e-walk">neocities</a> or signing
-								  my <a href="http://e-walk.atabook.org">guestbook</a> on your way out :-)</p>
+								  my <a href="https://e-walk.atabook.org/">guestbook</a> on your way out :-)</p>
 							</div>
 						</div>
 					</div>
