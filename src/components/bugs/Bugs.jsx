@@ -4,7 +4,7 @@ import Nav from '../nav/Nav.jsx'
 import AsideDetails from '../aside/AsideDetails.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
-import styles from './Bugs.module.css'
+import * as styles from './Bugs.module.css'
 
 const Bugs = () => {
   return (

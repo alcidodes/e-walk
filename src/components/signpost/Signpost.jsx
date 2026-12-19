@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
 import pageData from '../../data/pageData.js'
-import styles from './Signpost.module.css'
+import * as styles from './Signpost.module.css'
 
 const Signpost = ({ page }) => {
   const signpostPages = pageData.filter(p => p.signpost)

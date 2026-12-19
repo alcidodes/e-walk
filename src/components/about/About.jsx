@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import { aboutImgPath, iconImgPath } from '../../constants.js'
 import Nav from '../nav/Nav.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
-import styles from './About.module.css'
+import * as styles from './About.module.css'
 
 const About = () => {
   const [openBrochure, setOpenBrochure] = useState(false)
@@ -89,7 +89,7 @@ const About = () => {
 						</div>
 					</div>
 					<div className={styles.brochure} style={{ zIndex: 1 }}>
-						<div className={styles.brochurePage} id={styles.third}
+						<div className={styles.brochurePage}
               style={ openBrochure? { transform: `
 								translateX(calc(${+openBrochure} * var(--brochure-width)))
 								skewY(calc(${-openBrochure} * var(--brochure-skew)))

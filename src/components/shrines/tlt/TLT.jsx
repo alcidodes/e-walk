@@ -2,7 +2,7 @@ import { useState } from 'react'
 import tltData from '../../../data/tltData.js'
 import Nav from '../../nav/Nav.jsx'
 import Signpost from '../../signpost/Signpost.jsx'
-import styles from './TLT.module.css'
+import * as styles from './TLT.module.css'
 
 const TLT = () => {
   const [expandTabs, setExpandTabs] = useState(false)

@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import styles from './Nav.module.css'
+import * as styles from './Nav.module.css'
 
 const Nav = () => {
   return (

@@ -4,7 +4,7 @@ import { shrinePageRegex, rootDir, initText, commandList, houseLines } from './t
 import blogData from '../../data/blogData.js'
 import pageData from '../../data/pageData.js'
 import HeightResizable from '../resizable/HeightResizable.jsx'
-import styles from './Terminal.module.css'
+import * as styles from './Terminal.module.css'
 
 const Terminal = () => {
   const [currDir, setCurrDir] = useState('/')

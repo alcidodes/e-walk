@@ -5,7 +5,7 @@ import Nav from '../../nav/Nav.jsx'
 import AsideDetails from '../../aside/AsideDetails.jsx'
 import Signpost from '../../signpost/Signpost.jsx'
 import LoadedImage from '../../image/LoadedImage.jsx'
-import styles from './KGLW.module.css'
+import * as styles from './KGLW.module.css'
 
 const kglwData = musicData.filter(album => album.artist == "King Gizzard & The Lizard Wizard").toReversed()
 const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
@@ -48,7 +48,6 @@ const AlbumButton = ({ album, onClick }) => {
         onClick={onClick}
       >
         <LoadedImage
-          className={styles.albumImg}
           src={toAlbumImgPath(album.id)}
           alt={album.album}
         />
@@ -62,7 +61,6 @@ const AlbumInfo = ({ album }) => {
   return (
     <div className={styles.albumInfo}>
       <LoadedImage
-        className={styles.albumImg}
         src={toAlbumImgPath(album.id)}
         alt={album.album}
       />

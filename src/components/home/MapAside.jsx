@@ -2,8 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { mapImgPath, iconImgPath } from '../../constants.js'
 import changelog from '../../data/changelog.js'
-import miniBrochure from '/public/images/svg/miniBrochure.svg'
-import styles from './MapAside.module.css'
+import * as styles from './MapAside.module.css'
 
 const webringScripts = [
   "https://cdring.neocities.org/cdring/onionring-variables.js",
@@ -60,7 +59,19 @@ const MapAside = () => {
         <Link className={styles.animatedImg} id={styles.left} to="/about"
           style={{ alignSelf: "center", marginTop: "25px", marginLeft: "70px", height: "150px", rotate: "-5deg" }}
         >
-          <img src={miniBrochure} alt="a brochure" />
+          <svg width="90" height="150" aria-label="mini brochure button">
+            <defs>
+              <linearGradient id="sky">
+                <stop offset="0%" stopColor="#9bdea8"/>
+                <stop offset="50%" stopColor="#dbefaf"/>
+                <stop offset="100%" stopColor="#9bdea8"/>
+              </linearGradient>
+            </defs>
+            <rect width="90" height="150" x="0" y="0" fill="#6dc37a"/>
+            <path fill="url(#sky)" d="M 0,75 Q 23,38 45,75 t 45,0 M 90,75 90,0 0,0 0,75"/>
+            <rect width="45" height="4" x="10" y="10" fill="black"/>
+            <rect width="45" height="4" x="25" y="20" fill="black"/>
+          </svg>
         </Link>
 
         <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="/photos"
@@ -80,12 +91,12 @@ const MapAside = () => {
           <div>
             <div>
               <p>This site is part of the <strong><a href="https://cdring.neocities.org/">CDRing</a></strong></p>
-              <div className={styles.cdrNav}>
-                <a className={styles.cdrPrev} href="https://cyanweb.neocities.org">&lt; Prev</a>
+              <div>
+                <a href="https://cyanweb.neocities.org">&lt; Prev</a>
                 <a href="https://cdring.neocities.org/">
-                  <img className={styles.cdrBadge} src="https://cdring.neocities.org/ringcdimages/kgatlw2.jpg" alt="CDRing badge"/>
+                  <img src="https://cdring.neocities.org/ringcdimages/kgatlw2.jpg" alt="CDRing badge"/>
                 </a>
-                <a className={styles.cdrNext} href="https://rawrpawz1.neocities.org">Next &gt;</a>
+                <a href="https://rawrpawz1.neocities.org">Next &gt;</a>
               </div>
               <p><a href="https://cdring.neocities.org/">Index</a></p>
             </div>

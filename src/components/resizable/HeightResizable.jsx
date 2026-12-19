@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import styles from './HeightResizable.module.css'
+import * as styles from './HeightResizable.module.css'
 
 const HeightResizable = ({ children, defaultHeight, minHeight, maxHeight }) => {
   const [pressed, setPressed] = useState(false)

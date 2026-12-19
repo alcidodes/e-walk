@@ -1,6 +1,6 @@
 import Nav from '../../nav/Nav.jsx'
 import Signpost from '../../signpost/Signpost.jsx'
-import styles from './Deltarune.module.css'
+import * as styles from './Deltarune.module.css'
 
 const Deltarune = () => {
   return (

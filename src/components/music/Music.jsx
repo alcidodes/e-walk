@@ -5,7 +5,7 @@ import Nav from '../nav/Nav.jsx'
 import AsideDetails from '../aside/AsideDetails.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
-import styles from './Music.module.css'
+import * as styles from './Music.module.css'
 
 const albumData = musicData.filter(album => album.favTracks.length != 0)
 const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
@@ -38,7 +38,7 @@ const AlbumInfo = ({ album }) => {
         src={toAlbumImgPath(album.id)}
         alt={album.album}
       />
-      <div className={styles.albumText}>
+      <div>
         <p>
           ★ {album.album} ({album.year})<br/>
           {album.artist}<br/>

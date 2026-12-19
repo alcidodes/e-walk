@@ -1,4 +1,4 @@
-import styles from './AsideDetails.module.css'
+import * as styles from './AsideDetails.module.css'
 
 const AsideDetails = ({ children }) => {
   return (

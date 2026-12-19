@@ -3,7 +3,7 @@ import photoData from '../../data/photoData.js'
 import Nav from '../nav/Nav.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
-import styles from './Photos.module.css'
+import * as styles from './Photos.module.css'
 
 const Photos = () => {
   return (

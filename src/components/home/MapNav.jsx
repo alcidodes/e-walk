@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { mapIconPath } from '../../constants.js'
 import pageData from '../../data/pageData.js'
-import styles from './MapNav.module.css'
+import * as styles from './MapNav.module.css'
 
 const MapNav = () => {
   return (

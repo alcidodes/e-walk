@@ -1,6 +1,6 @@
 // Source: https://stackoverflow.com/a/75269362
 import { useState, useEffect } from 'react'
-import styles from './Draggable.module.css'
+import * as styles from './Draggable.module.css'
 
 const Draggable = ({ children }) => {
   const [pressed, setPressed] = useState(false)
