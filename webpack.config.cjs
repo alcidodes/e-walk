@@ -3,7 +3,7 @@ const path = require("path")
 module.exports = {
   mode: "production",
   entry: "./src/main.jsx",
-  output: { path: path.resolve(__dirname, "public") },
+  output: { path: path.resolve(__dirname, "dist") },
   module: {
     rules: [
       {
