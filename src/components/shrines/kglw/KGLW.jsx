@@ -30,7 +30,7 @@ const KGLW = () => {
       </aside>
       <main id="content">
         <section className={styles.albumGallery}>
-          {kglwData.map(album => <AlbumButton album={album} onClick={() => setSelectedAlbum(album)} />)}
+          {kglwData.map(album => <AlbumButton key={album.id} album={album} onClick={() => setSelectedAlbum(album)} />)}
         </section>
         <section className={styles.selectedAlbum}>
           <AlbumInfo album={selectedAlbum} />
@@ -43,7 +43,7 @@ const KGLW = () => {
 
 const AlbumButton = ({ album, onClick }) => {
   return (
-    <div className={styles.albumButton} key={album.id}>
+    <div className={styles.albumButton}>
       <button
         onClick={onClick}
       >

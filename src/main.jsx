@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route, Links } from 'react-router'
+import { BrowserRouter, Routes, Route } from 'react-router'
 import './main.css'
 
 import Home from './components/home/Home'

@@ -16,7 +16,20 @@ const webringScripts = [
 ]
 
 const MapAside = () => {
-  webringScripts.forEach(url => loadExternalScript(url))
+  const LoadExternalScript = (url) => {
+    useEffect(() => {
+      const script = document.createElement('script')
+    
+      script.src = url
+      script.async = true
+    
+      document.body.appendChild(script)
+        
+      return (() => { document.body.removeChild(script) })
+    }, [url]);
+  }
+
+  webringScripts.forEach(url => LoadExternalScript(url))
 
   return (
     <div className={styles.mapAside}>
@@ -99,19 +112,6 @@ const MapAside = () => {
       </div>
     </div>
   )
-}
-
-const loadExternalScript = (url) => {
-  useEffect(() => {
-    const script = document.createElement('script')
-  
-    script.src = url
-    script.async = true
-  
-    document.body.appendChild(script)
-      
-    return (() => { document.body.removeChild(script) })
-  }, []);
 }
 
 export default MapAside

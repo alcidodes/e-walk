@@ -23,7 +23,7 @@ const Bugs = () => {
         </AsideDetails>
       </aside>
       <main id="content" className={styles.bugContainer}>
-        {bugData.map(bug => <Bug bug={bug} />)}
+        {bugData.map(bug => <Bug key={bug.id} bug={bug} />)}
       </main>
       <Signpost page="bugs" />
     </div>
@@ -32,7 +32,7 @@ const Bugs = () => {
 
 const Bug = ({ bug }) => {
   return (
-    <div className={styles.figureBorder} key={bug.id}>
+    <div className={styles.figureBorder}>
       <figure>
         <LoadedImage
           className={styles.figureImg}

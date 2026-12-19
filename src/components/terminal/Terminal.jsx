@@ -19,24 +19,13 @@ const Terminal = () => {
 
   useEffect(() => {
     // update terminal input value when input cursor updates
-    if (inputCursor < 0) {
-      setTerminalInput(lastInput)
-    } else {
-      setTerminalInput(inputHistory.toReversed()[inputCursor])
-    }
+    setTerminalInput(inputCursor < 0 ? lastInput : inputHistory.toReversed()[inputCursor])
   }, [inputCursor])
 
   useEffect(() => {
     // scroll terminal input into view when terminal output updates
     document.getElementById("input").scrollIntoView()
-    // set input cursor back to start and clear last input
-    setInputCursor(-1)
-    setLastInput('')
   }, [terminalOutput])
-
-  const appendTerminalOutput = (lines) => {
-    setTerminalOutput(terminalOutput => [...terminalOutput, ...lines])
-  }
 
   const handleTerminalChange = (e) => {
     e.preventDefault()
@@ -48,18 +37,12 @@ const Terminal = () => {
     switch (e.key) {
       case "ArrowUp":
         e.preventDefault()
-        if (inputCursor < 0) {
-          setLastInput(terminalInput)
-        }
-        if (inputCursor + 1 < inputHistory.length) {
-          setInputCursor(inputCursor => inputCursor + 1)
-        }
+        if (inputCursor < 0) setLastInput(terminalInput)
+        if (inputCursor + 1 < inputHistory.length) setInputCursor(inputCursor => inputCursor + 1)
         break
       case "ArrowDown":
         e.preventDefault()
-        if (inputCursor >= 0) {
-          setInputCursor(inputCursor => inputCursor - 1)
-        }
+        if (inputCursor >= 0) setInputCursor(inputCursor => inputCursor - 1)
         break
       default:
         break
@@ -68,46 +51,52 @@ const Terminal = () => {
 
   const handleTerminalSubmit = (e) => {
     e.preventDefault()
+    let output = [`e-walk:${rootDir}${currDir}$ ${terminalInput}`]
     const argv = terminalInput.split(' ')
-    setInputHistory(inputHistory => [...inputHistory, terminalInput])
-    appendTerminalOutput([`e-walk:${rootDir}${currDir}$ ${terminalInput}`])
-    setTerminalInput('')
-    
+
     switch (argv[0]) {
       case "open":
         if (argv.length != 2) {
-          appendTerminalOutput(["usage: open <file>"])
+          output.push("usage: open <file>")
         } else {
           let newFile = open(currDir, argv[1])
           if (newFile) setCurrFile(newFile)
-          else appendTerminalOutput(["error: no such file"])
+          else output.push("error: no such file")
         }
         break
       case "cd":
         if (argv.length != 2) {
-          appendTerminalOutput(["usage: cd <dir>"])
+          output.push(["usage: cd <dir>"])
         } else {
           let newDir = cd(currDir, argv[1])
           if (newDir) setCurrDir(newDir)
-          else appendTerminalOutput(["error: no such directory"])
+          else output.push("error: no such directory")
         }
         break
       case "clear":
-        setTerminalOutput([])
+        output = []
         break
       case "help":
-        appendTerminalOutput(commandList)
+        output = [...output, ...commandList]
         break
       case "ls":
-        appendTerminalOutput(ls(currDir))
+        output = [...output, ...ls(currDir)]
         break
       case "house":
-        appendTerminalOutput(houseLines)
+        output = [...output, ...houseLines]
         break
       default:
-        appendTerminalOutput(["error: command not recognised"])
+        output.push("error: command not recognised")
         break
     }
+
+    setInputHistory(inputHistory => [...inputHistory, terminalInput])
+
+    setTerminalOutput(output.length > 0 ? terminalOutput => [...terminalOutput, ...output] : [])
+    setTerminalInput('')
+
+    setLastInput('')
+    setInputCursor(-1)
   }
 
   return (
@@ -121,7 +110,7 @@ const Terminal = () => {
               {
                 pageData
                   .filter(page => !(pageRegex.test(page.path)))
-                  .map(page => <TerminalNavLink page={page} />)
+                  .map(page => <TerminalNavLink key={page.name} page={page} />)
               }
             </ul>
             <details open={true}>
@@ -130,7 +119,7 @@ const Terminal = () => {
                 {
                   pageData
                     .filter(page => (pageRegex.test(page.path)))
-                    .map(page => <TerminalNavLink page={page} />)
+                    .map(page => <TerminalNavLink key={page.name} page={page} />)
                 }
               </ul>
             </details>
@@ -172,7 +161,7 @@ const Terminal = () => {
 const TerminalNavLink = ({ page }) => {
   const pathName = page.path.replace(/\..*\//, '')
   return (
-    <li key={page.name} className={ pathName == "terminal" ? styles.selectedPage : '' }>
+    <li className={ pathName == "terminal" ? styles.selectedPage : '' }>
       <Link to={`.${page.path}`}>{pathName}</Link>
     </li>
   )

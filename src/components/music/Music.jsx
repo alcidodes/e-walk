@@ -23,7 +23,7 @@ const Music = () => {
         </AsideDetails>
       </aside>
       <main id="content">
-        {albumData.map(album => <AlbumInfo album={album} />)}
+        {albumData.map(album => <AlbumInfo key={album.id} album={album} />)}
       </main>
       <Signpost page="music" />
     </div>
@@ -32,7 +32,7 @@ const Music = () => {
 
 const AlbumInfo = ({ album }) => {
   return (
-    <div className={styles.albumContainer} key={album.id}>
+    <div className={styles.albumContainer}>
       <LoadedImage
         className={styles.albumImg}
         src={toAlbumImgPath(album.id)}

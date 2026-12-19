@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import tltData from '../../../data/tltData'
 import Nav from '../../nav/Nav'
-import AsideDetails from '../../aside/AsideDetails'
 import Signpost from '../../signpost/Signpost'
 import styles from './TLT.module.css'
 
@@ -13,32 +12,30 @@ const TLT = () => {
       <aside>
         <Nav />
         <h1>The Locked Tomb</h1>
-        {/* <AsideDetails> */}
-          <p>
-            The Locked Tomb (tlt) is a series of sci-fantasy novels written by Tamsyn Muir.
-            there are three books currently out:
-            Gideon the Ninth, Harrow the Ninth, and Nona the Ninth, plus three short stories.
-          </p>
-          <p>tlt is a series about necromancers and cavaliers, love and death, and dykes.</p>
-          <p>
-            since reading and re-reading tlt, i have accumulated some songs that i think are reminiscent of the characters and events of the series.
-            most of them are about Gideon and Harrow, because i'm sappy about them.
-          </p>
-          <p>
-            i've put all the lyrics to these songs on this page along with my thoughts on how i view them in relation to the story, in chronological order.
-            each song is colour-coded by the character whose perspective i see the song from.
-          </p>
-          <p>
-            unsurprisingly, <b style={{ textDecoration: "underline" }}>
-              everything on this page will contain major spoilers for the series.</b>
-          </p>
-          <p>
-            if you haven't yet read tlt, i highly recommend you do before reading any further!
-          </p>
-          <p>
-            click on song titles or the button below to view the lyrics and my notes~
-          </p>
-        {/* </AsideDetails> */}
+        <p>
+          The Locked Tomb (tlt) is a series of sci-fantasy novels written by Tamsyn Muir.
+          there are three books currently out:
+          Gideon the Ninth, Harrow the Ninth, and Nona the Ninth, plus three short stories.
+        </p>
+        <p>tlt is a series about necromancers and cavaliers, love and death, and dykes.</p>
+        <p>
+          since reading and re-reading tlt, i have accumulated some songs that i think are reminiscent of the characters and events of the series.
+          most of them are about Gideon and Harrow, because i'm sappy about them.
+        </p>
+        <p>
+          i've put all the lyrics to these songs on this page along with my thoughts on how i view them in relation to the story, in chronological order.
+          each song is colour-coded by the character whose perspective i see the song from.
+        </p>
+        <p>
+          unsurprisingly, <b style={{ textDecoration: "underline" }}>
+            everything on this page will contain major spoilers for the series.</b>
+        </p>
+        <p>
+          if you haven't yet read tlt, i highly recommend you do before reading any further!
+        </p>
+        <p>
+          click on song titles or the button below to view the lyrics and my notes~
+        </p>
         <button
           className={styles.expandButton}
           onClick={() => setExpandTabs(expand => !expand)}
@@ -64,7 +61,7 @@ const TLT = () => {
 const Lyrics = ({ expandTabs }) => {
   let currBookTitle = ''
   let currHeaderTitle = ''
-  return tltData.map(lyrics => {
+  return tltData.map((lyrics, ind) => {
     let bookTitle = <></>;
     let headerTitle = <></>;
 
@@ -78,11 +75,11 @@ const Lyrics = ({ expandTabs }) => {
     }
 
     return (
-      <>
+      <div key={ind}>
         {bookTitle}
         {headerTitle}
         <LyricsInfo lyrics={lyrics} expandTabs={expandTabs} />
-      </>
+      </div>
     )
   })
 }

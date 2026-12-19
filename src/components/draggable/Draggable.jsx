@@ -15,11 +15,11 @@ const Draggable = ({ children }) => {
 
   useEffect(() => {
     const onMouseMove = (e) => {
-      setPos({
-        // x: getBoundedValue(pos.x + e.clientX - initMousePos.x, -1 * dragArea.width, 0),
-        // y: getBoundedValue(pos.y + e.clientY - initMousePos.y, -1 * dragArea.height, 0)
-        x: pos.x + e.clientX - initMousePos.x,
-        y: pos.y + e.clientY - initMousePos.y
+      setPos(pos => {
+          return {
+          x: pos.x + e.clientX - initMousePos.x,
+          y: pos.y + e.clientY - initMousePos.y
+        }
       })
       e.preventDefault()
     }
@@ -42,12 +42,6 @@ const Draggable = ({ children }) => {
       {children}
     </div>
   )
-}
-
-const getBoundedValue = (val, min, max) => {
-  if (val < min) return min
-  if (val > max) return max
-  return val
 }
 
 export default Draggable

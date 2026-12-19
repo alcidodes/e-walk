@@ -24,8 +24,8 @@ const RecipePages = () => {
   let recipeLink = ''
 
   recipeData.forEach(recipe => {
-    pages.push(<RecipePageSpread recipe={recipe} />)
-    recipeLink = <li key={`${recipe.id}-link`}><a href={'#' + recipe.id}>{recipe.name}</a></li>
+    pages.push(<RecipePageSpread key={recipe.id} recipe={recipe} />)
+    recipeLink = <li key={recipe.id}><a href={'#' + recipe.id}>{recipe.name}</a></li>
     switch (recipe.type) {
       case "Lunch":
         lunchLinks.push(recipeLink)
@@ -48,7 +48,7 @@ const RecipePages = () => {
 
           <h2>Lunch</h2>
           <ul>{lunchLinks}</ul>
-
+          
           <h2>Treat</h2>
           <ul>{treatLinks}</ul>
         </div>
@@ -62,7 +62,7 @@ const RecipePages = () => {
 
 const RecipePageSpread = ({ recipe }) => {
   return (
-    <div className={styles.book} id={recipe.id} key={recipe.id}>
+    <div className={styles.book} id={recipe.id}>
       <div className={styles.pageL}>
         <div className={styles.pageTurn}><a href="#start">&lt;- back</a></div>
         <h1>{recipe.name}</h1>

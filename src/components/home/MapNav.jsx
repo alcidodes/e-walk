@@ -15,7 +15,7 @@ const MapNav = () => {
           <MapNavDiv icon="waterways.png" name="waterways" />
           <MapNavDiv icon="sealed-road.png" name="sealed road" />
           <MapNavDiv icon="walking-track.png" name="walking track" />
-          {pageData.map(page => <MapNavLink {...page} />)}
+          {pageData.map(page => <MapNavLink key={page.name} {...page} />)}
         </ul>
       </div>
       <div className={styles.warnings}>
@@ -39,7 +39,7 @@ const MapNav = () => {
 
 const MapNavLink = ({ path, icon, name, style }) => {
   return (
-    <li key={name}>
+    <li>
       <Link to={path} style={style}>
         <img src={mapIconPath + icon} alt="" />{name}
       </Link>
@@ -49,7 +49,7 @@ const MapNavLink = ({ path, icon, name, style }) => {
 
 const MapNavDiv = ({ icon, name }) => {
   return (
-    <li key={name}>
+    <li>
       <div>
         <img src={mapIconPath + icon} alt="" />{name}
       </div>

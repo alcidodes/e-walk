@@ -5,13 +5,19 @@ const HeightResizable = ({ children, defaultHeight, minHeight, maxHeight }) => {
   const [pressed, setPressed] = useState(false)
   const [height, setHeight] = useState(defaultHeight)
 
-  const onMouseDown = (e) => {
+  const onMouseDown = () => {
     setPressed(true)
+  }
+
+  const getBoundedValue = (val) => {
+    if (val < minHeight) return minHeight
+    if (val > maxHeight) return maxHeight
+    return val
   }
 
   useEffect(() => {
     const onMouseMove = (e) => {
-      setHeight(getBoundedValue(e.clientY, minHeight, maxHeight))
+      setHeight(getBoundedValue(e.clientY))
       e.preventDefault()
     }
     if (pressed) window.addEventListener("mousemove", onMouseMove)
@@ -37,12 +43,6 @@ const HeightResizable = ({ children, defaultHeight, minHeight, maxHeight }) => {
       />
     </div>
   )
-}
-
-const getBoundedValue = (val, min, max) => {
-  if (val < min) return min
-  if (val > max) return max
-  return val
 }
 
 export default HeightResizable
