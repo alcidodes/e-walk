@@ -2,7 +2,8 @@
   background-image: none;
 }
 .kglw main {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(auto, 1fr) auto;
   width: 100%;
   padding: 0;
   box-shadow: none;
@@ -13,7 +14,7 @@
 
 .selectedAlbum {
   background-color: var(--dark-grey);
-  max-width: 300px;
+  width: 350px;
   padding: var(--padding);
   overflow: auto;
 }
@@ -43,7 +44,7 @@
 	transform: scale(1.03);
 }
 
-@media (width < 1300px) {
+@media (width < 1200px) {
   .albumGallery {
     grid-template-columns: 1fr 1fr 1fr;
   }
@@ -67,7 +68,6 @@
 @media (width < 1000px) {
   .albumGallery {
     grid-template-columns: 1fr 1fr;
-    overflow: unset;
   }
 
   .selectedAlbum,
