@@ -1,10 +1,12 @@
-import Nav from '../../nav/Nav.jsx'
-import Signpost from '../../signpost/Signpost.jsx'
+import { deltaruneImgPath } from '../../constants.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
+import Nav from '../nav/Nav.jsx'
+import Signpost from '../signpost/Signpost.jsx'
 import * as styles from './Deltarune.module.css'
 
 const Deltarune = () => {
   return (
-    <div className={styles.deltarune}>
+    <PageWrapper className={styles.deltarune} backgroundImg="background-g1.png">
       <aside>
         <Nav />
         <h1>DELTARUNE SPECULATION</h1>
@@ -86,7 +88,7 @@ const Deltarune = () => {
           <section className={styles.dialogueBox} title="Yellow and Blue battle, ch5">
             <div className={styles.leftExpandTwoColumns}>
               <p>It's evidence. You'll know what it was evidence for when it happens.</p>
-              <img src="/public/images/deltarune/egg.png" alt="egg" />
+              <img src={`${deltaruneImgPath}egg.png`} alt="egg" />
             </div>
           </section>
   
@@ -193,7 +195,7 @@ const Deltarune = () => {
         </section>
       </main>
       <Signpost page="deltarune" />
-    </div>
+    </PageWrapper>
   )
 }
 

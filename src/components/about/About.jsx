@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { aboutImgPath, iconImgPath } from '../../constants.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
 import * as styles from './About.module.css'
@@ -9,7 +10,7 @@ const About = () => {
   const [openBrochure, setOpenBrochure] = useState(false)
 
   return (
-    <div className={styles.about}>
+    <PageWrapper className={styles.about}>
       <main id="content">
         <Nav />
 				<div>
@@ -128,7 +129,7 @@ const About = () => {
 					</div>
 				</div>
       </main>
-    </div>
+    </PageWrapper>
   )
 }
 

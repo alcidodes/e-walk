@@ -1,9 +1,8 @@
-const shrinePageRegex = /\/.*\/.*/
 const rootDir = "~/src/data/blogs"
 
 const initText = [
-  "GET /Terminal.jsx .............. [HTTP/1.1 200 OK 4ms]",
-  "GET /Terminal.module.css ....... [HTTP/1.1 200 OK 2ms]",
+  "GET /Terminal.jsx ......... [HTTP/1.1 200 OK 4ms]",
+  "GET /Terminal.module.css .. [HTTP/1.1 200 OK 2ms]",
   " _____ _       __ __ _     _   __",
   "|  ___| |     / /   | |   | | / /",
   "|  _| | | _  / / /| | |   | |/ /",
@@ -36,4 +35,4 @@ const houseLines = [
   "```````````````````````"
 ]
 
-export { shrinePageRegex, rootDir, initText, commandList, houseLines }
+export { rootDir, initText, commandList, houseLines }

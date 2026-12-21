@@ -1,5 +1,6 @@
 import { bugImgPath } from '../../constants.js'
 import bugData from '../../data/bugData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import AsideDetails from '../aside/AsideDetails.jsx'
 import Signpost from '../signpost/Signpost.jsx'
@@ -8,7 +9,7 @@ import * as styles from './Bugs.module.css'
 
 const Bugs = () => {
   return (
-    <div className={styles.bugs}>
+    <PageWrapper className={styles.bugs} backgroundImg="background-c2.png">
       <aside>
         <Nav />
         <h1>Welcome to the bug gallery</h1>
@@ -26,7 +27,7 @@ const Bugs = () => {
         {bugData.map(bug => <Bug key={bug.id} bug={bug} />)}
       </main>
       <Signpost page="bugs" />
-    </div>
+    </PageWrapper>
   )
 }
 

@@ -11,23 +11,23 @@ import Photos from './components/photos/Photos.jsx'
 import Outgoing from './components/outgoing/Outgoing.jsx'
 import Recipes from './components/recipes/Recipes.jsx'
 import Terminal from './components/terminal/Terminal.jsx'
-import Deltarune from './components/shrines/deltarune/Deltarune.jsx'
-import KGLW from './components/shrines/kglw/KGLW.jsx'
-import TLT from './components/shrines/tlt/TLT.jsx'
+import Deltarune from './components/deltarune/Deltarune.jsx'
+import KGLW from './components/kglw/KGLW.jsx'
+import TLT from './components/tlt/TLT.jsx'
 import NotFound from './components/notfound/NotFound.jsx'
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/bugs" element={<Bugs />} />
-      <Route path="/links" element={<Outgoing />} />
-      <Route path="/media_log" element={<MediaLog />} />
-      <Route path="/music" element={<Music />} />
-      <Route path="/photos" element={<Photos />} />
-      <Route path="/recipes" element={<Recipes />} />
-      <Route path="/terminal" element={<Terminal />} />
+      <Route path="/info/about" element={<About />} />
+      <Route path="/things/bugs" element={<Bugs />} />
+      <Route path="/info/links" element={<Outgoing />} />
+      <Route path="/media/media_log" element={<MediaLog />} />
+      <Route path="/media/music" element={<Music />} />
+      <Route path="/things/photos" element={<Photos />} />
+      <Route path="/things/recipes" element={<Recipes />} />
+      <Route path="/things/terminal" element={<Terminal />} />
       <Route path="/shrines/deltarune" element={<Deltarune />} />
       <Route path="/shrines/kglw" element={<KGLW />} />
       <Route path="/shrines/tlt" element={<TLT />} />

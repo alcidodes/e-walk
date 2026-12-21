@@ -1,10 +1,11 @@
 import { buttonImgPath } from '../../constants.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import * as styles from './Outgoing.module.css'
 
 const Outgoing = () => {
   return (
-    <div>
+    <PageWrapper>
       <aside>
         <Nav />
         <h1>Links n stuff</h1>
@@ -83,7 +84,7 @@ const Outgoing = () => {
 					<p><a href="https://www.youtube.com/watch?v=kya_LXa_y1E" target="_blank">string theory lied to us and now science communication is hard by Angela Collier</a></p>
 				</section>
       </main>
-    </div>
+    </PageWrapper>
   )
 }
 

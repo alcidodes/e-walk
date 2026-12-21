@@ -3,6 +3,7 @@
 	flex-wrap: wrap;
 	gap: var(--margin);
 	width: auto;
+	margin: var(--margin) 0;
 }
 .buttonsContainer img {
 	width: 88px;

@@ -1,5 +1,6 @@
 import { photoImgPath } from '../../constants.js'
 import photoData from '../../data/photoData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
@@ -7,7 +8,7 @@ import * as styles from './Photos.module.css'
 
 const Photos = () => {
   return (
-    <div className={styles.photos}>
+    <PageWrapper className={styles.photos} backgroundImg="background-g2.png">
       <aside>
         <Nav />
         <h1>Welcome to the photo gallery</h1>
@@ -17,7 +18,7 @@ const Photos = () => {
         {photoData.map(photo => <Photo key={photo.id} photo={photo} />)}
       </main>
       <Signpost page="photos" />
-    </div>
+    </PageWrapper>
   )
 }
 

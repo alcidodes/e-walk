@@ -1,8 +1,9 @@
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 
 const MediaLog = () => {
   return (
-    <div>
+    <PageWrapper>
       <aside>
         <Nav />
         <h1>Welcome to the media log</h1>
@@ -10,7 +11,7 @@ const MediaLog = () => {
       </aside>
       <main id="content">
       </main>
-    </div>
+    </PageWrapper>
   )
 }
 

@@ -1,10 +1,11 @@
 import { useState } from 'react'
-import { albumImgPath } from '../../../constants.js'
-import musicData from '../../../data/musicData.js'
-import Nav from '../../nav/Nav.jsx'
-import AsideDetails from '../../aside/AsideDetails.jsx'
-import Signpost from '../../signpost/Signpost.jsx'
-import LoadedImage from '../../image/LoadedImage.jsx'
+import { albumImgPath } from '../../constants.js'
+import musicData from '../../data/musicData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
+import Nav from '../nav/Nav.jsx'
+import AsideDetails from '../aside/AsideDetails.jsx'
+import Signpost from '../signpost/Signpost.jsx'
+import LoadedImage from '../image/LoadedImage.jsx'
 import * as styles from './KGLW.module.css'
 
 const kglwData = musicData.filter(album => album.artist == "King Gizzard & The Lizard Wizard").toReversed()
@@ -14,7 +15,7 @@ const KGLW = () => {
   const [selectedAlbum, setSelectedAlbum] = useState(kglwData[0])
 
   return (
-    <div className={styles.kglw}>
+    <PageWrapper className={styles.kglw} backgroundImg="none">
       <aside>
         <Nav />
         <h1>KING GIZZARD & THE LIZARD WIZARD!!!</h1>
@@ -37,7 +38,7 @@ const KGLW = () => {
         </section>
       </main>
       <Signpost page="kglw" />
-    </div>
+    </PageWrapper>
   )
 }
 

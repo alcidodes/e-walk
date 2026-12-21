@@ -34,7 +34,7 @@ const MapAside = () => {
         {changelog.map((log, ind) => <li key={ind}><b>{log.date}</b>: {log.desc}</li>)}
       </ul>
         
-      <div className={styles.corkboard}>
+      <div className={styles.corkboard} style={{ backgroundImage: `url(${mapImgPath}noise.png)` }}>
         <Link className={styles.animatedImg} id={styles.left} to="/shrines/kglw"
           style={{ zIndex: 1, alignSelf: "center", rotate: "12deg", boxShadow: "none" }}
         >
@@ -56,7 +56,7 @@ const MapAside = () => {
           scroll down for webrings
         </p>
 
-        <Link className={styles.animatedImg} id={styles.left} to="/about"
+        <Link className={styles.animatedImg} id={styles.left} to="/info/about"
           style={{ alignSelf: "center", marginTop: "25px", marginLeft: "70px", height: "150px", rotate: "-5deg" }}
         >
           <svg width="90" height="150" aria-label="mini brochure button">
@@ -74,7 +74,7 @@ const MapAside = () => {
           </svg>
         </Link>
 
-        <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="/photos"
+        <Link className={`${styles.animatedImg} ${styles.photo}`} id={styles.left} to="/things/photos"
           style={{ zIndex: 1, marginTop: "-60px", rotate: "-8deg" }}
         >
           <img src={`${mapImgPath}photo.png`} alt="nature photo" />

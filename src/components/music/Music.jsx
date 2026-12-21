@@ -1,6 +1,7 @@
 import { albumImgPath } from '../../constants.js'
 import musicData from '../../data/musicData.js'
 import currentlyListening from '../../data/currentlyListening.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import AsideDetails from '../aside/AsideDetails.jsx'
 import Signpost from '../signpost/Signpost.jsx'
@@ -12,7 +13,7 @@ const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
 
 const Music = () => {
   return (
-    <div className={styles.music}>
+    <PageWrapper className={styles.music}>
       <aside>
         <Nav />
         <h1>Welcome to the album gallery</h1>
@@ -26,7 +27,7 @@ const Music = () => {
         {albumData.map(album => <AlbumInfo key={album.id} album={album} />)}
       </main>
       <Signpost page="music" />
-    </div>
+    </PageWrapper>
   )
 }
 

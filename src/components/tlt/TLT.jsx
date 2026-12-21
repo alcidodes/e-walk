@@ -1,14 +1,15 @@
 import { useState } from 'react'
-import tltData from '../../../data/tltData.js'
-import Nav from '../../nav/Nav.jsx'
-import Signpost from '../../signpost/Signpost.jsx'
+import tltData from '../../data/tltData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
+import Nav from '../nav/Nav.jsx'
+import Signpost from '../signpost/Signpost.jsx'
 import * as styles from './TLT.module.css'
 
 const TLT = () => {
   const [expandTabs, setExpandTabs] = useState(false)
 
   return (
-    <div className={styles.tlt}>
+    <PageWrapper className={styles.tlt} backgroundImg="background-space.png">
       <aside>
         <Nav />
         <h1>The Locked Tomb</h1>
@@ -54,7 +55,7 @@ const TLT = () => {
         </div>
       </main>
       <Signpost page="tlt" />
-    </div>
+    </PageWrapper>
   )
 }
 

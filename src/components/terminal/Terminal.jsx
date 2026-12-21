@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { shrinePageRegex, rootDir, initText, commandList, houseLines } from './terminalConstants.js'
+import { rootDir, initText, commandList, houseLines } from './terminalConstants.js'
 import blogData from '../../data/blogData.js'
 import pageData from '../../data/pageData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import HeightResizable from '../resizable/HeightResizable.jsx'
 import * as styles from './Terminal.module.css'
 
@@ -100,25 +101,50 @@ const Terminal = () => {
   }
 
   return (
-    <div className={styles.ide}>
+    <PageWrapper className={styles.ide} backgroundImg="none">
       <aside>
         <nav className={styles.explorer}>
-          <details open={true}>
+          <details open={false}>
             <summary>e-walk</summary>
             <ul>
               <li><Link to="/">home</Link></li>
-              {
-                pageData
-                  .filter(page => !(shrinePageRegex.test(page.path)) && page.name != "guestbook")
-                  .map(page => <TerminalNavLink key={page.name} page={page} />)
-              }
             </ul>
+            <details open={true}>
+              <summary>info</summary>
+              <ul>
+                {
+                  pageData
+                    .filter(page => (page.path.startsWith("/info/")))
+                    .map(page => <TerminalNavLink key={page.name} page={page} />)
+                }
+              </ul>
+            </details>
+            <details open={true}>
+              <summary>things</summary>
+              <ul>
+                {
+                  pageData
+                    .filter(page => (page.path.startsWith("/things/")))
+                    .map(page => <TerminalNavLink key={page.name} page={page} />)
+                }
+              </ul>
+            </details>
+            <details open={true}>
+              <summary>media</summary>
+              <ul>
+                {
+                  pageData
+                    .filter(page => (page.path.startsWith("/media/")))
+                    .map(page => <TerminalNavLink key={page.name} page={page} />)
+                }
+              </ul>
+            </details>
             <details open={true}>
               <summary>shrines</summary>
               <ul>
                 {
                   pageData
-                    .filter(page => (shrinePageRegex.test(page.path)) && page.name != "guestbook")
+                    .filter(page => (page.path.startsWith("/shrines/")))
                     .map(page => <TerminalNavLink key={page.name} page={page} />)
                 }
               </ul>
@@ -154,7 +180,7 @@ const Terminal = () => {
 						</form>
         </section>
       </main>
-    </div>
+    </PageWrapper>
   )
 }
 

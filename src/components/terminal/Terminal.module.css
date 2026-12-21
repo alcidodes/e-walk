@@ -107,8 +107,8 @@
   margin-right: 1ch;
 }
 
-@media (width > 600px) {
-	main {
-		border-left: var(--border);
-	}
+@media (width < 600px) {
+  .ide main section {
+    overflow: unset;
+  }
 }

@@ -2,7 +2,6 @@
   --small-padding: calc(0.5 * var(--padding));
   --large-padding: calc(1.5 * var(--padding));
 
-  background-image: url("/public/images/background/background-space.png");
   background-size: contain;
   background-position-x: right;
 }
@@ -75,9 +74,6 @@
 }
 
 @media (width < 900px) {
-  .tlt aside {
-    overflow: auto;
-  }
   .columnContainer {
     flex-direction: column;
   }

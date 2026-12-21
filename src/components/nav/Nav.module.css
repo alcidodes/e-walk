@@ -27,6 +27,6 @@
 
 @media (width < 800px) {
   .compactNav {
-    max-width: none;
+    max-width: 100%;
   }
 }

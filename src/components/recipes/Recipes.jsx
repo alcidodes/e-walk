@@ -1,11 +1,12 @@
 import recipeData from '../../data/recipeData.js'
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import * as styles from './Recipes.module.css'
 
 const Recipes = () => {
   return (
-    <div className={styles.recipes}>
+    <PageWrapper className={styles.recipes} backgroundImg="background-g1.png">
       <aside>
         <Nav />
         <h1>The cookbook</h1>
@@ -15,7 +16,7 @@ const Recipes = () => {
         <RecipePages />
       </main>
       <Signpost page="recipes" />
-    </div>
+    </PageWrapper>
   )
 }
 

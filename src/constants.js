@@ -1,14 +1,11 @@
-
-const imgPath = "/images/"
-
-const mapImgPath = imgPath + "map/"
-const mapIconPath = mapImgPath + "icons/"
-
-const aboutImgPath = imgPath + "about/"
-const albumImgPath = imgPath + "music/"
-const bugImgPath = imgPath + "bugs/"
-const iconImgPath = imgPath + "icons/"
-const photoImgPath = imgPath + "photos/"
-const buttonImgPath = imgPath + "buttons/"
-
-export { imgPath, mapImgPath, mapIconPath, aboutImgPath, albumImgPath, bugImgPath, iconImgPath, photoImgPath, buttonImgPath }
+export const imgPath = "/images/"
+export const backgroundImgPath = imgPath + "background/"
+export const mapImgPath = imgPath + "map/"
+export const mapIconPath = mapImgPath + "icons/"
+export const aboutImgPath = imgPath + "about/"
+export const albumImgPath = imgPath + "music/"
+export const bugImgPath = imgPath + "bugs/"
+export const iconImgPath = imgPath + "icons/"
+export const photoImgPath = imgPath + "photos/"
+export const buttonImgPath = imgPath + "buttons/"
+export const deltaruneImgPath = imgPath + "deltarune/"

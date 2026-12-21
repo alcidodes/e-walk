@@ -6,7 +6,7 @@ const Nav = () => {
     <nav className={styles.compactNav}>
       <p>e-walk</p>
       <Link to="/">home</Link>
-      <Link to="/about">info</Link>
+      <Link to="/info/about">info</Link>
     </nav>
   )
 }

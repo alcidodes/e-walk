@@ -1,3 +1,4 @@
+import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Map from './Map.jsx'
 import MapAside from './MapAside.jsx'
 import MapNav from './MapNav.jsx'
@@ -5,7 +6,7 @@ import * as styles from './Home.module.css'
 
 const Home = () => {
   return (
-    <div className={styles.home}>
+    <PageWrapper className={styles.home}>
       <main id="content" className={styles.mapContainer}>
         <Map />
         <MapNav />
@@ -13,7 +14,7 @@ const Home = () => {
       <aside className={styles.mapAside}>
         <MapAside />
       </aside>
-    </div>
+    </PageWrapper>
   )
 }
 

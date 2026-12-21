@@ -65,11 +65,6 @@
 }
 
 @media (width < 1000px) {
-  .kglw main {
-    width: unset;
-    overflow: auto;
-  }
-
   .albumGallery {
     grid-template-columns: 1fr 1fr;
     overflow: unset;

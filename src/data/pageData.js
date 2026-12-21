@@ -1,5 +1,5 @@
 const pageData = [{
-  path: "/about",
+  path: "/info/about",
   icon: "info.png",
   name: "info",
   pos: {
@@ -8,7 +8,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "/links",
+  path: "/info/links",
   icon: "pointer.png",
   name: "links",
   pos: {
@@ -26,7 +26,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "/bugs",
+  path: "/things/bugs",
   icon: "bug.png",
   name: "insects",
   pos: {
@@ -35,7 +35,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "/photos",
+  path: "/things/photos",
   icon: "camera.png",
   name: "photos",
   pos: {
@@ -44,7 +44,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "/music",
+  path: "/media/music",
   icon: "music.png",
   name: "music",
   pos: {
@@ -53,7 +53,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "/media_log",
+  path: "/media/media_log",
   icon: "book.png",
   name: "media log",
   pos: {
@@ -62,7 +62,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "/recipes",
+  path: "/things/recipes",
   icon: "food.png",
   name: "cookbook",
   pos: {
@@ -71,7 +71,7 @@ const pageData = [{
   },
   signpost: true
 }, {
-  path: "/terminal",
+  path: "/things/terminal",
   icon: "terminal.png",
   name: "terminal",
   pos: {
@@ -80,7 +80,7 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "/chainmail",
+  path: "/things/chainmail",
   icon: "unknown.png",
   name: "chainmail",
   pos: {
