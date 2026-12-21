@@ -35,8 +35,10 @@ const Outgoing = () => {
             <a href="https://fearofmusic.neocities.org/" target="_blank"><img src={`${buttonImgPath}fearofmusic-button.png`} alt="fearofmusic" /></a>
             <a href="https://gameheart.neocities.org/" target="_blank"><img src={`${buttonImgPath}gameheart-button.gif`} alt="gameheart" /></a>
             <a href="https://ghostingpen.net/" target="_blank"><img src={`${buttonImgPath}ghostingpen-button.png`} alt="ghostingpen" /></a>
+						<a href="https://johndavid.neocities.org/" target="_blank"><img src={`${buttonImgPath}john-david-button.webp`} alt="johndavid" /></a>
             <a href="https://karpverse.net/" target="_blank"><img src={`${buttonImgPath}karpverse-button.png`} alt="karpverse" /></a>
-            <a href="https://petrapixel.neocities.org/" target="_blank"><img src={`${buttonImgPath}petrapixel-button.png`} alt="petrapixel" /></a>
+            <a href="https://kirb.pet/" target="_blank"><img src={`${buttonImgPath}kirb-button.gif`} alt="kirbeedia" /></a>
+						<a href="https://petrapixel.neocities.org/" target="_blank"><img src={`${buttonImgPath}petrapixel-button.png`} alt="petrapixel" /></a>
             <a href="https://polyducks.co.uk/" target="_blank"><img src={`${buttonImgPath}polyducks-button.gif`} alt="polyducks" /></a>
             <a href="https://ribo.zone/" target="_blank"><img src={`${buttonImgPath}ribozone-button.png`} alt="ribozone" /></a>
             <a href="https://scenemime.neocities.org/" target="_blank"><img src={`${buttonImgPath}scenemime-button.gif`} alt="scenemime" /></a>
