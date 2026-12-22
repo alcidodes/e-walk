@@ -1,0 +1,82 @@
+/* Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
+
+.unifrakturcook-bold {
+  font-family: "UnifrakturCook", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.chainmail {
+  --chainmail-width: 300px;
+
+  background-size: auto;
+  background-blend-mode: hard-light;
+}
+.chainmail main {
+  padding-bottom: var(--padding);
+}
+.chainmail h1 {
+  font-family: "UnifrakturCook", monospace;
+  font-size: 1.8em;
+  letter-spacing: 2px;
+}
+
+.chainmailContainer {
+	display: flex;
+  gap: var(--margin);
+  margin-top: var(--margin);
+}
+
+.chainmailImg {
+  min-width: var(--chainmail-width);
+	width: var(--chainmail-width);
+}
+
+.chainmailBanner {
+  background-color: var(--dark-grey);
+  background-blend-mode: color-dodge;
+  background-repeat: repeat;
+  width: 100%;
+  height: 40px;
+  margin: var(--margin) 0;
+}
+
+.chainmailInfo {
+  width: 100%;
+}
+
+.chainmailInfo table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.chainmailInfo tr:hover {
+  background-color: var(--medium-dark-grey);
+}
+
+.chainmailInfo td,
+.chainmailInfo th {
+  padding: 5px;
+}
+.chainmailInfo th {
+  text-align: start;
+  vertical-align: top;
+  width: 100px;
+}
+
+.chainmailInfo tr {
+  border-bottom: var(--border);
+}
+.chainmailInfo :last-child {
+  border-bottom: none;
+}
+
+@media (width < 800px) {
+  .chainmailContainer {
+    flex-direction: column;
+  }
+  .chainmailImg {
+    width: unset;
+  }
+}

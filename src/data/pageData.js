@@ -81,7 +81,7 @@ const pageData = [{
   signpost: false
 }, {
   path: "/things/chainmail",
-  icon: "unknown.png",
+  icon: "chainmail.png",
   name: "chainmail",
   pos: {
     left: 280,
