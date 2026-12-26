@@ -1,4 +1,7 @@
 const changelog = [{
+  date: "22.12.26",
+  desc: "added chainmail page"
+}, {
   date: "19.12.26",
   desc: "complete site rework! source code refactored for reactjs. layout changes. added terminal page"
 }, {
