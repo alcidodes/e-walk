@@ -13,6 +13,20 @@ const musicData = [{
   listeningStatus: "",
   notes: "i fell in love with this very quickly. it's delicious"
 }, {
+  id: "aphex-twin-selected-ambient-works-85-92",
+  album: "Selected Ambient Works 85-92 ",
+  artist: "Aphex Twin",
+  year: "1992",
+  genre: "ambient techno",
+  tracks: [],
+  favTracks: [
+    "Xtal",
+    "Pulsewidth",
+    "Ptolemy"
+  ],
+  listeningStatus: "",
+  notes: "super nice sounds"
+}, {
   id: "black-sabbath-paranoid",
   album: "Paranoid",
   artist: "Black Sabbath",
@@ -97,20 +111,6 @@ const musicData = [{
   ],
   listeningStatus: "",
   notes: "fun and rhythmic"
-}, {
-  id: "depeche-mode-violator",
-  album: "Violator",
-  artist: "Depeche Mode",
-  year: "1990",
-  genre: "synthpop",
-  tracks: [],
-  favTracks: [
-    "Personal Jesus",
-    "Enjoy the Silence",
-    "World in My Eyes"
-  ],
-  listeningStatus: "",
-  notes: "a classic"
 }, {
   id: "desert-sessions-the-desert-sessions-9-and-10",
   album: "The Desert Sessions, Vols. 9 & 10",
@@ -1296,7 +1296,7 @@ const musicData = [{
   notes: "i found Yo La Tengo by pure luck after seeing Return to Hot Chicken recommended on my dad’s Spotify. i just had to give a listen to such a funny sounding song title, and safe to say it got me hooked"
 }, {
   id: "yo-la-tengo-and-then-nothing-turned-itself-inside-out",
-  album: "And The Nothing Turned Itself Inside-Out",
+  album: "And Then Nothing Turned Itself Inside-Out",
   artist: "Yo La Tengo",
   year: "2000",
   genre: "indie rock",

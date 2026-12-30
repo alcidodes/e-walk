@@ -2,6 +2,7 @@ import { backgroundImgPath, chainmailImgPath } from '../../constants.js'
 import chainmailData from '../../data/chainmailData.js'
 import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
+import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
 import * as styles from './Chainmail.module.css'
 
@@ -25,6 +26,7 @@ const Chainmail = () => {
       <main id="content">
         {chainmailData.map(mail => <MailEntry key={mail.id} mail={mail} />)}
       </main>
+      <Signpost page="chainmail" />
     </PageWrapper>
   )
 }

@@ -44,6 +44,24 @@ const pageData = [{
   },
   signpost: true
 }, {
+  path: "/things/chainmail",
+  icon: "chainmail.png",
+  name: "chainmail",
+  pos: {
+    left: 280,
+    top:  310
+  },
+  signpost: true
+}, {
+  path: "/things/lists",
+  icon: "list.png",
+  name: "lists",
+  pos: {
+    left: 680,
+    top:  430
+  },
+  signpost: true
+}, {
   path: "/media/music",
   icon: "music.png",
   name: "music",
@@ -62,11 +80,11 @@ const pageData = [{
   },
   signpost: false
 }, {
-  path: "/things/recipes",
-  icon: "food.png",
-  name: "cookbook",
+  path: "/things/tutorials",
+  icon: "question-mark.png",
+  name: "tutorials",
   pos: {
-    left: 740,
+    left: 780,
     top:  220
   },
   signpost: true
@@ -76,18 +94,18 @@ const pageData = [{
   name: "terminal",
   pos: {
     left: 780,
-    top:  220
+    top:  180
   },
   signpost: false
 }, {
-  path: "/things/chainmail",
-  icon: "chainmail.png",
-  name: "chainmail",
+  path: "/things/recipes",
+  icon: "food.png",
+  name: "cookbook",
   pos: {
-    left: 280,
-    top:  310
+    left: 740,
+    top:  220
   },
-  signpost: false
+  signpost: true
 }, {
   path: "/shrines/tlt",
   icon: "skull.png",

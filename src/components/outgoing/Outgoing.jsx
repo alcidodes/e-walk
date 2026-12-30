@@ -57,6 +57,7 @@ const Outgoing = () => {
 					<p>photos page layout was inspired by <a href="https://ribo.zone/free/snippets/" target="_blank">ribo zone</a></p>
 					<p>album gallery layout was inspired by <a href="https://altalenae.neocities.org/" target="_blank">altalenae</a></p>
 					<p>album gallery images were retrieved from <a href="https://rateyourmusic.com/" target="_blank">rate your music</a></p>
+					<p>lists page layout was inspired by <a href="https://crotovane.neocities.org/" target="_blank">crotovane</a></p>
 					{/* <p>media log was inspired by <a href="https://vulpecula.neocities.org/" target="_blank">vulpecula</a></p> */}
 				</section>
 

@@ -4,29 +4,21 @@
   flex-wrap: wrap;
   gap: 5px;
   max-width: var(--aside-width);
-}
-.compactNav *,
-.compactNav a,
-.compactNav a:visited {
-  background-color: var(--sea-green);
-  color: black;
-  margin: 0;
-  padding: 0 5px;
-}
-.compactNav a:hover,
-.compactNav a:focus {
-  background-color: unset;
-	color: var(--sea-green);
-}
-.compactNav a {
-  text-decoration: none;
-}
-.compactNav p {
-  flex-grow: 1;
-}
 
-@media (width < 800px) {
-  .compactNav {
-    max-width: 100%;
+  *,
+  a,
+  a:visited {
+    background-color: var(--sea-green);
+    color: black;
+    margin: 0;
+    padding: 0 5px;
+  }
+  a:hover,
+  a:focus {
+    background-color: unset;
+    color: var(--sea-green);
+  }
+  a {
+    text-decoration: none;
   }
 }

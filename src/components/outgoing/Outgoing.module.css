@@ -4,12 +4,14 @@
 	gap: var(--margin);
 	width: auto;
 	margin: var(--margin) 0;
-}
-.buttonsContainer img {
-	width: 88px;
-	height: 31px;
-}
-.buttonsContainer img:hover,
-.buttonsContainer div:hover {
-	transform: scale(1.05);
+
+	img {
+		width: 88px;
+		height: 31px;
+	}
+	img:hover,
+	div:hover {
+		transform: scale(1.05);
+	}
+	
 }

@@ -1,15 +1,13 @@
-import { albumImgPath } from '../../constants.js'
+import { toAlbumImgPath } from '../../constants.js'
 import musicData from '../../data/musicData.js'
 import currentlyListening from '../../data/currentlyListening.js'
 import PageWrapper from '../pagewrapper/PageWrapper.jsx'
 import Nav from '../nav/Nav.jsx'
-import AsideDetails from '../aside/AsideDetails.jsx'
 import Signpost from '../signpost/Signpost.jsx'
 import LoadedImage from '../image/LoadedImage.jsx'
 import * as styles from './Music.module.css'
 
 const albumData = musicData.filter(album => album.favTracks.length != 0)
-const toAlbumImgPath = (id) => `${albumImgPath}${id}-Cover-Art.jpg`
 
 const Music = () => {
   return (
@@ -18,10 +16,8 @@ const Music = () => {
         <Nav />
         <h1>Welcome to the album gallery</h1>
         <p>here are some albums and soundtracks i love and recommend</p>
-        <AsideDetails>
-          <CurrentlyListening />
-          <AlbumStats />
-        </AsideDetails>
+        <CurrentlyListening />
+        <AlbumStats />
       </aside>
       <main id="content">
         {albumData.map(album => <AlbumInfo key={album.id} album={album} />)}
@@ -84,7 +80,7 @@ const CurrentlyListening = () => {
         {currentlyListening.map(a => 
           <LoadedImage
             key={a.id}
-            className={styles.miniAlbumImg}
+            className={styles.albumImg}
             src={toAlbumImgPath(a.id)}
             alt={a.album} title={a.album}
           />

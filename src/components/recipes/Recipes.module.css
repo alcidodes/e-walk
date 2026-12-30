@@ -1,56 +1,56 @@
 .recipes {
   --book-width: 800px;
-}
-
-/* Desktop */
-
-@media (width > 1100px) {
-  .recipeContainer {
-    width: var(--book-width);
-    overflow-x: hidden;
-    border-left: var(--border);
-    border-right: var(--border);
-  }
-
-  .book {
-    background-color: black;
-    display: flex !important;
-    position: absolute;
-    height: 100%;
-    width: var(--book-width);
-  }
-	.book:target {
-		display: flex;
-		z-index: 2;
-	}
-	.book.start {
-		display: flex;
-		z-index: 1;
-	}
   
-  .pageL, .pageR {
-    height: 100%;
-    width: 50%;
-    overflow-y: auto;
+  @media (width > 1100px) {
+    .recipeContainer {
+      width: var(--book-width);
+      overflow-x: hidden;
+      border-left: var(--border);
+      border-right: var(--border);
+
+      .book {
+        background-color: black;
+        display: flex !important;
+        position: absolute;
+        height: 100%;
+        width: var(--book-width);
+
+        .pageL, .pageR {
+          height: 100%;
+          width: 50%;
+          overflow-y: auto;
+        }
+        .seam {
+          background-color: var(--medium-light-grey);
+          width: 1px;
+          margin: 0 var(--padding);
+        }
+      }
+      .book:target {
+        display: flex;
+        z-index: 2;
+      }
+      .book.start {
+        display: flex;
+        z-index: 1;
+      }
+    }
   }
-  .seam {
-    background-color: var(--medium-light-grey);
-    width: 1px;
-    margin: 0 var(--padding);
-  }
-}
+  
+  .recipeContainer {
+    box-shadow: none;
 
-.recipeContainer {
-  box-shadow: none;
-}
+    .book {
+      .pageTurn {
+        margin: var(--margin) 0;
+      }
 
-.pageTurn {
-  margin: var(--margin) 0;
-}
-
-.book ol {
-	list-style: outside decimal;
-}
-.book li {
-	line-height: 1.5em;
+      ol {
+        list-style: outside decimal;
+      }
+      li {
+        line-height: 1.5em;
+      }  
+    }
+  } 
 }

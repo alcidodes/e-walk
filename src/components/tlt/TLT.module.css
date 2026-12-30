@@ -4,80 +4,85 @@
 
   background-size: contain;
   background-position-x: right;
-}
-.tlt h1 {
-  color: var(--off-white);
-}
 
-.expandButton {
-  margin-bottom: var(--margin);
-  padding: 0 5px;
-}
-
-.lyricsContainer {
-  margin-bottom: var(--margin);
-}
-
-.lyrics summary {
-  padding: var(--small-padding);
-}
-.lyrics summary:hover {
-  background-color: var(--dark-grey);
-	cursor: pointer;
-}
-.lyrics summary::marker {
-  content: "+ ";
-}
-.lyrics[open] summary::marker {
-  content: "− ";
-}
-
-.columnContainer {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  padding-left: var(--small-padding);
-}
-.columnContainer :first-child {
-  width: 500px;
-}
-.columnContainer :last-child {
-  width: 100%;
-}
-.columnContainer ul {
-  line-height: 1.5em;
-  list-style: none;
-  padding-left: var(--padding);
-}
-
-.songList {
-  list-style: none;
-  padding-left: var(--large-padding);
-}
-
-/* Lyric colours */
-
-.gideon {
-  color: #d78930;
-}
-.harrow {
-  color: #5383d6;
-}
-.pyrrha {
-  color: #cc3f3f;
-}
-.alecto {
-  color: #d7c840;
-}
-.john {
-  color: var(--light-grey);
-}
-
-@media (width < 900px) {
-  .columnContainer {
-    flex-direction: column;
+  h1 {
+    color: var(--off-white);
   }
-  .columnContainer :first-child {
+  
+  .expandButton {
+    margin-bottom: var(--margin);
+    padding: 0 5px;
+  }
+  
+  .lyricsContainer {
+    margin-bottom: var(--margin);
+
+    .lyrics[open] summary::marker {
+      content: "− ";
+    }
+    .lyrics {
+      summary {
+        padding: var(--small-padding);
+      }
+      summary:hover {
+        background-color: var(--dark-grey);
+        cursor: pointer;
+      }
+      summary::marker {
+        content: "+ ";
+      }
+  
+      /* Lyric colours */
+    
+      .gideon {
+        color: #d78930;
+      }
+      .harrow {
+        color: #5383d6;
+      }
+      .pyrrha {
+        color: #cc3f3f;
+      }
+      .alecto {
+        color: #d7c840;
+      }
+      .john {
+        color: var(--light-grey);
+      }
+    }
+  }
+  
+  .columnContainer {
+    display: flex;
+    flex-direction: row;
     width: 100%;
+    padding-left: var(--small-padding);
+
+    :first-child {
+      width: 500px;
+    }
+    :last-child {
+      width: 100%;
+    }
+    ul {
+      line-height: 1.5em;
+      list-style: none;
+      padding-left: var(--padding);
+    }
+  }
+  
+  .songList {
+    list-style: none;
+    padding-left: var(--large-padding);
+  }
+  
+  @media (width < 900px) {
+    .columnContainer {
+      flex-direction: column;
+
+      :first-child {
+        width: 100%;
+      }
+    }
   }
 }

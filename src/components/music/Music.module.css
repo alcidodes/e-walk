@@ -1,61 +1,60 @@
 .music {
   --album-width: 200px;
-}
-.music main {
-  padding-bottom: var(--padding);
-}
 
-/* Album gallery */
-
-.albumContainer {
-	display: flex;
-  gap: var(--margin);
-}
-.albumContainer > .albumImg {
-  min-width: var(--album-width);
-	width: var(--album-width);
-}
-
-.albumImg {
-  margin-top: var(--margin);
-}
-.albumImg img:hover {
-	mix-blend-mode: luminosity;
-}
-
-.miniAlbumContainer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--padding);
-}
-
-.miniAlbumImg {
-  width: 60px;
-}
-
-/* Album stats */
-
-.stats {
-  padding-bottom: var(--padding);
-}
-.stats table .bar {
-  background-color: var(--light-grey);
-  height: 10px;
-}
-.stats table tr > *:first-child {
-  min-width: 110px;
-}
-.stats table tr > *:last-child {
-  width: 100%;
-}
-
-@media (width < 800px) {
-  .music {
-    --album-width: 100px;
+  main {
+    padding-bottom: var(--padding);
   }
 
   .albumContainer {
-    flex-direction: column;
-    gap: 0;
+    display: flex;
+    gap: var(--margin);
+
+    .albumImg {
+      min-width: var(--album-width);
+      width: var(--album-width);
+      margin-top: var(--margin);
+
+      img:hover {
+        mix-blend-mode: luminosity;
+      }
+    }
+  }
+  
+  .miniAlbumContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--padding);
+
+    .albumImg {
+      width: 60px;
+    }
+  }
+  
+  /* Album stats */
+  
+  .stats {
+    padding-bottom: var(--padding);
+
+    table {
+      .bar {
+        background-color: var(--light-grey);
+        height: 10px;
+      }
+      tr > *:first-child {
+        min-width: 110px;
+      }
+      tr > *:last-child {
+        width: 100%;
+      }
+    }
+  }
+  
+  @media (width < 800px) {
+    --album-width: 100px;
+  
+    .albumContainer {
+      flex-direction: column;
+      gap: 0;
+    }
   }
 }

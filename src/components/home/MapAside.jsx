@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router'
-import { mapImgPath, iconImgPath } from '../../constants.js'
+import { mapImgPath, iconImgPath, backgroundImgPath } from '../../constants.js'
 import changelog from '../../data/changelog.js'
 import * as styles from './MapAside.module.css'
 
@@ -17,7 +17,8 @@ const MapAside = () => {
       const script = document.createElement('script')
     
       script.src = url
-      script.async = true
+      script.async = false
+      script.defer = true
     
       document.body.appendChild(script)
         
@@ -34,7 +35,7 @@ const MapAside = () => {
         {changelog.map((log, ind) => <li key={ind}><b>{log.date}</b>: {log.desc}</li>)}
       </ul>
         
-      <div className={styles.corkboard} style={{ backgroundImage: `url(${mapImgPath}noise.png)` }}>
+      <div className={styles.corkboard} style={{ backgroundImage: `url(${backgroundImgPath}noise.png)` }}>
         <Link className={styles.animatedImg} id={styles.left} to="/shrines/kglw"
           style={{ zIndex: 1, alignSelf: "center", rotate: "12deg", boxShadow: "none" }}
         >
@@ -87,21 +88,7 @@ const MapAside = () => {
 
         <div className={`${styles.note} ${styles.cdr}`} id="cdr"
           style={{ alignSelf: "center", marginTop: "10px" }}
-        >
-          <div>
-            <div>
-              <p>This site is part of the <strong><a href="https://cdring.neocities.org/">CDRing</a></strong></p>
-              <div>
-                <a href="https://cyanweb.neocities.org">&lt; Prev</a>
-                <a href="https://cdring.neocities.org/">
-                  <img src="https://cdring.neocities.org/ringcdimages/kgatlw2.jpg" alt="CDRing badge"/>
-                </a>
-                <a href="https://rawrpawz1.neocities.org">Next &gt;</a>
-              </div>
-              <p><a href="https://cdring.neocities.org/">Index</a></p>
-            </div>
-          </div>
-        </div>
+        />
 
         <div className={`${styles.note} ${styles.kglw}`} id="kglw-webring"
           style={{ marginTop: "10px" }}
