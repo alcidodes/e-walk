@@ -16,8 +16,8 @@ import Lists from './components/lists/Lists.jsx'
 import Photos from './components/photos/Photos.jsx'
 import Recipes from './components/recipes/Recipes.jsx'
 import Terminal from './components/terminal/Terminal.jsx'
-import Tutorials from './components/tutorials/Tutorials.jsx'
-import ReactTutorial from './components/tutorials/react/ReactTutorial.jsx'
+// import Tutorials from './components/tutorials/Tutorials.jsx'
+// import ReactTutorial from './components/tutorials/react/ReactTutorial.jsx'
 
 import Deltarune from './components/deltarune/Deltarune.jsx'
 import KGLW from './components/kglw/KGLW.jsx'
@@ -47,10 +47,10 @@ createRoot(document.getElementById('root')).render(
         <Route path="photos" element={<Photos />} />
         <Route path="recipes" element={<Recipes />} />
         <Route path="terminal" element={<Terminal />} />
-        <Route path="tutorials" element={<Tutorials />}>
+        {/* <Route path="tutorials" element={<Tutorials />}>
           <Route index element={<ReactTutorial />} />
           <Route path="react" element={<ReactTutorial />} />
-        </Route>
+        </Route> */}
       </Route>
       
       <Route path="shrines">
