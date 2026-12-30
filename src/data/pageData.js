@@ -87,7 +87,7 @@ const pageData = [{
     left: 780,
     top:  220
   },
-  signpost: true
+  signpost: false
 }, {
   path: "/things/terminal",
   icon: "terminal.png",
